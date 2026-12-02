@@ -1,12 +1,12 @@
 {
-  "version": "2026-11-28-v163",
-  "dataThrough": "2026-11-28",
-  "lastSync": "2026-11-28T10:05:42+00:00",
-  "latestReview": "2026-11-28",
+  "version": "2026-12-02-v1.0",
+  "dataThrough": "2026-12-01",
+  "lastSync": "2026-12-02T04:36:53+00:00",
+  "latestReview": "2026-12-02",
   "metrics": {
-    "activities": 88,
-    "runs": 41,
-    "totalKm": 172.67459999999997
+    "activities": 94,
+    "runs": 42,
+    "totalKm": 178.2332
   },
   "weeklyKm": [
     {
@@ -48,14 +48,18 @@
     {
       "w": "11/22",
       "km": 15.7973
+    },
+    {
+      "w": "11/29",
+      "km": 5.5586
     }
   ],
   "historicalRefresh": {
-    "fetched": 88,
-    "new": 0,
+    "fetched": 6,
+    "new": 4,
     "revised": 0,
     "warnings": 1,
     "connectCorrectedSetsComplete": false
   },
-  "source": "Aggregate only; personal PFT/recovery and FIT data private."
+  "source": "Aggregate only; personal recovery, FIT and Petra results remain private. Latest sync incremental, not a 365-day refresh."
 }
