@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "dataThrough": "2026-11-28",
+  "dataThrough": "2026-12-01",
   "firstActivityDate": "2026-09-24",
   "weeks": [
     {
@@ -249,6 +249,31 @@
         "hybrid": 2,
         "erg": 2,
         "bike": 1,
+        "mobility": 0,
+        "other": 0
+      }
+    },
+    {
+      "week": "2026-11-29",
+      "km": 5.5586,
+      "runSec": 2093,
+      "runs": 1,
+      "count": 6,
+      "seconds": {
+        "run": 2093,
+        "strength": 4496,
+        "hybrid": 651,
+        "erg": 309,
+        "bike": 0,
+        "mobility": 0,
+        "other": 0
+      },
+      "counts": {
+        "run": 1,
+        "strength": 3,
+        "hybrid": 1,
+        "erg": 1,
+        "bike": 0,
         "mobility": 0,
         "other": 0
       }
