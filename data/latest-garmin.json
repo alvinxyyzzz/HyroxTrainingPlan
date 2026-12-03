@@ -1,12 +1,12 @@
 {
   "version": "2026-12-04-v1.0",
   "dataThrough": "2026-12-03",
-  "lastSync": "2026-12-03T05:10:24+00:00",
+  "lastSync": "2026-12-03T21:42:55+00:00",
   "latestReview": "2026-12-04",
   "metrics": {
-    "activities": 96,
-    "runs": 43,
-    "totalKm": 181.7182
+    "activities": 98,
+    "runs": 44,
+    "totalKm": 184.8143
   },
   "weeklyKm": [
     {
@@ -51,15 +51,15 @@
     },
     {
       "w": "11/29",
-      "km": 9.0436
+      "km": 12.1397
     }
   ],
   "historicalRefresh": {
-    "fetched": 7,
+    "fetched": 98,
     "new": 2,
     "revised": 0,
-    "warnings": 0,
+    "warnings": 9,
     "connectCorrectedSetsComplete": false
   },
-  "source": "Aggregate only; private recovery, FIT and Petra scores remain in private data. Latest activity sync incremental; December 3 evening interval not yet in activity table."
+  "source": "Aggregate only; private recovery, FIT and Petra scores remain private. Full 365-day reconciliation completed with warnings."
 }
