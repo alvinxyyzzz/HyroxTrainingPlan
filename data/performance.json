@@ -255,13 +255,13 @@
     },
     {
       "week": "2026-11-29",
-      "km": 9.0436,
-      "runSec": 3498,
-      "runs": 2,
-      "count": 8,
+      "km": 12.1397,
+      "runSec": 4865,
+      "runs": 3,
+      "count": 10,
       "seconds": {
-        "run": 3498,
-        "strength": 4496,
+        "run": 4865,
+        "strength": 4707,
         "hybrid": 2157,
         "erg": 309,
         "bike": 0,
@@ -269,8 +269,8 @@
         "other": 0
       },
       "counts": {
-        "run": 2,
-        "strength": 3,
+        "run": 3,
+        "strength": 4,
         "hybrid": 2,
         "erg": 1,
         "bike": 0,
