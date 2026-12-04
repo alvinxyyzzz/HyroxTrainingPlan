@@ -1,10 +1,10 @@
 {
   "version": "2026-12-04-v1.0",
-  "dataThrough": "2026-12-03",
-  "lastSync": "2026-12-03T21:42:55+00:00",
+  "dataThrough": "2026-12-04",
+  "lastSync": "2026-12-04T10:42:14+00:00",
   "latestReview": "2026-12-04",
   "metrics": {
-    "activities": 98,
+    "activities": 101,
     "runs": 44,
     "totalKm": 184.8143
   },
@@ -55,11 +55,11 @@
     }
   ],
   "historicalRefresh": {
-    "fetched": 98,
-    "new": 2,
+    "fetched": 101,
+    "new": 0,
     "revised": 0,
-    "warnings": 9,
+    "warnings": 14,
     "connectCorrectedSetsComplete": false
   },
-  "source": "Aggregate only; private recovery, FIT and Petra scores remain private. Full 365-day reconciliation completed with warnings."
+  "source": "Public aggregates only; authenticated private snapshot contains personal metrics."
 }
