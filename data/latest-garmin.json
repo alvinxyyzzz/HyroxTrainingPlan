@@ -1,12 +1,12 @@
 {
   "version": "2026-12-04-v1.0",
-  "dataThrough": "2026-12-04",
-  "lastSync": "2026-12-04T10:42:14+00:00",
-  "latestReview": "2026-12-04",
+  "dataThrough": "2026-12-05",
+  "lastSync": "2026-12-05T06:05:25+00:00",
+  "latestReview": "2026-12-05",
   "metrics": {
-    "activities": 101,
-    "runs": 44,
-    "totalKm": 184.8143
+    "activities": 103,
+    "runs": 45,
+    "totalKm": 195.3498
   },
   "weeklyKm": [
     {
@@ -51,15 +51,15 @@
     },
     {
       "w": "11/29",
-      "km": 12.1397
+      "km": 22.6752
     }
   ],
   "historicalRefresh": {
-    "fetched": 101,
+    "fetched": 103,
     "new": 0,
-    "revised": 0,
-    "warnings": 14,
+    "revised": 1,
+    "warnings": 17,
     "connectCorrectedSetsComplete": false
   },
-  "source": "Public aggregates only; authenticated private snapshot contains personal metrics."
+  "source": "Public aggregates only; private snapshot includes detailed personal metrics."
 }
