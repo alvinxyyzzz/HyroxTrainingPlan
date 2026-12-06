@@ -7,8 +7,8 @@
   "scope": "./",
   "display": "standalone",
   "description": "HYROX LAB V1.0 · 彈性力量、站點混合訓練與 Garmin 趨勢",
-  "background_color": "#f2f5f1",
-  "theme_color": "#132d25",
+  "background_color": "#f2f2f7",
+  "theme_color": "#f2f2f7",
   "icons": [
     {
       "src": "./icon-192-v9.png",
