@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "dataThrough": "2026-12-05",
+  "dataThrough": "2026-12-06",
   "firstActivityDate": "2026-09-24",
   "weeks": [
     {
@@ -10,7 +10,7 @@
       "runs": 2,
       "count": 2,
       "seconds": {
-        "run": 5713,
+        "run": 5712,
         "strength": 0,
         "hybrid": 0,
         "erg": 0,
@@ -35,11 +35,11 @@
       "runs": 3,
       "count": 4,
       "seconds": {
-        "run": 3547,
+        "run": 3546,
         "strength": 0,
         "hybrid": 0,
         "erg": 0,
-        "bike": 4045,
+        "bike": 4044,
         "mobility": 0,
         "other": 0
       },
@@ -110,11 +110,11 @@
       "runs": 3,
       "count": 16,
       "seconds": {
-        "run": 4598,
-        "strength": 2463,
-        "hybrid": 4677,
+        "run": 4602,
+        "strength": 2454,
+        "hybrid": 4680,
         "erg": 0,
-        "bike": 2063,
+        "bike": 2064,
         "mobility": 0,
         "other": 0
       },
@@ -135,12 +135,12 @@
       "runs": 7,
       "count": 12,
       "seconds": {
-        "run": 8864,
+        "run": 8862,
         "strength": 0,
-        "hybrid": 1009,
-        "erg": 381,
-        "bike": 1285,
-        "mobility": 1580,
+        "hybrid": 1008,
+        "erg": 378,
+        "bike": 1284,
+        "mobility": 1584,
         "other": 0
       },
       "counts": {
@@ -160,12 +160,12 @@
       "runs": 5,
       "count": 13,
       "seconds": {
-        "run": 7641,
-        "strength": 879,
-        "hybrid": 1913,
-        "erg": 680,
+        "run": 7638,
+        "strength": 882,
+        "hybrid": 1914,
+        "erg": 678,
         "bike": 486,
-        "mobility": 2090,
+        "mobility": 2088,
         "other": 0
       },
       "counts": {
@@ -185,10 +185,10 @@
       "runs": 7,
       "count": 13,
       "seconds": {
-        "run": 9553,
+        "run": 9552,
         "strength": 3270,
-        "hybrid": 1835,
-        "erg": 662,
+        "hybrid": 1836,
+        "erg": 660,
         "bike": 0,
         "mobility": 0,
         "other": 0
@@ -210,12 +210,12 @@
       "runs": 4,
       "count": 11,
       "seconds": {
-        "run": 8944,
-        "strength": 2401,
-        "hybrid": 3553,
-        "erg": 644,
+        "run": 8946,
+        "strength": 2400,
+        "hybrid": 3552,
+        "erg": 642,
         "bike": 1152,
-        "mobility": 626,
+        "mobility": 624,
         "other": 0
       },
       "counts": {
@@ -235,10 +235,10 @@
       "runs": 4,
       "count": 11,
       "seconds": {
-        "run": 6813,
-        "strength": 1245,
-        "hybrid": 3003,
-        "erg": 631,
+        "run": 6816,
+        "strength": 1248,
+        "hybrid": 3006,
+        "erg": 630,
         "bike": 1044,
         "mobility": 0,
         "other": 0
@@ -261,9 +261,9 @@
       "count": 15,
       "seconds": {
         "run": 8610,
-        "strength": 6296,
-        "hybrid": 2744,
-        "erg": 967,
+        "strength": 6294,
+        "hybrid": 2736,
+        "erg": 972,
         "bike": 0,
         "mobility": 0,
         "other": 0
@@ -273,6 +273,31 @@
         "strength": 5,
         "hybrid": 4,
         "erg": 2,
+        "bike": 0,
+        "mobility": 0,
+        "other": 0
+      }
+    },
+    {
+      "week": "2026-12-06",
+      "km": 5.3214,
+      "runSec": 2111,
+      "runs": 1,
+      "count": 1,
+      "seconds": {
+        "run": 2112,
+        "strength": 0,
+        "hybrid": 0,
+        "erg": 0,
+        "bike": 0,
+        "mobility": 0,
+        "other": 0
+      },
+      "counts": {
+        "run": 1,
+        "strength": 0,
+        "hybrid": 0,
+        "erg": 0,
         "bike": 0,
         "mobility": 0,
         "other": 0
