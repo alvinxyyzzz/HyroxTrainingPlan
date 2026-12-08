@@ -1,10 +1,10 @@
 {
   "version": "2026-12-04-v1.0",
-  "dataThrough": "2026-12-06",
-  "lastSync": "2026-12-06T02:56:44+00:00",
+  "dataThrough": "2026-12-07",
+  "lastSync": "2026-12-08T13:40:40+00:00",
   "latestReview": "2026-12-06",
   "metrics": {
-    "activities": 104,
+    "activities": 108,
     "runs": 46,
     "totalKm": 200.6712
   },
@@ -59,10 +59,10 @@
     }
   ],
   "historicalRefresh": {
-    "fetched": 104,
-    "new": 1,
+    "fetched": 108,
+    "new": 0,
     "revised": 0,
-    "warnings": 18,
+    "warnings": 23,
     "connectCorrectedSetsComplete": false
   },
   "source": "Public aggregates only; private snapshot includes detailed personal metrics."
