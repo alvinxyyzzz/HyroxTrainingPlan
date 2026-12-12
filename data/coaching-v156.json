@@ -99,7 +99,7 @@
         "wed": "WB TECH · 或 Petra WOD替代｜技術日不是第三堂硬課；Wall Ball 6kg／3m：有效短組 3×10；休60–90秒，RPE≤5–6；同週Hybrid與WOD顆數合計，膝肩無痛才做。 / Easy Erg／Mobility：Ski／Row Easy RPE2–3；若參加Petra硬WOD，替代週四間歇，週六縮至RPE5–6或休息。",
         "thu": "Petra Interval · 品質跑｜RPE7–8上限，均速完成；不追最快單圈；暖身：Easy jog＋動態 10 min； / 主課：4×1000m 4:50–5:05/km；組間恢復 90–150秒／依Petra教練；先均速，若未恢復減為3趟；若Petra課表不同，以當日課取代，不另做；若週三硬WOD，今天Easy或休息。 / 收操：Easy jog／walk 10 min；",
         "fri": "完整休息｜恢復優先，不補課；",
-        "sat": "ATHLETE DENSITY · A/B/C｜選手部縮量版；RPE 6–7，非全力Max；若前一階兩次未達門檻，維持前階區塊數，不硬追。；暖身：Easy jog／Erg 5 min；動態髖踝、肩、漸進負荷 3 min；疼痛、步態改變、異常疲勞則降階或停。 / A · Ski / Snatch：SkiErg 350m；DB Hang Snatch 20次（輕負重、交替）；Run 350m；餘時 Ski 可控輸出；固定任務後最多2min餘時輸出；保留最後30秒緩和。 / B · Burpee / Carry：Burpee to Plate 12次；Farmer Carry 40m；Run 350–500m；餘時 Burpee 有效動作，RPE上限；原白板Carry單位與折返規格未明；本處方用公尺。 / C · Row / Wall Ball：RowErg 350m；Wall Ball 6kg 15顆；Run 350–500m；餘時 Row 可控輸出；有效顆數，記分組；若沒做C則不補。 / 輪替與計分：順序 ABCABC截取前2區塊；每區塊後 休1 min（最後不另計）；計分 固定任務完成時間＋餘時輸出；同設定才比較；到時間停止；若固定任務用完窗口，縮下一區塊工作量；動作變形、異常不適停止。連續兩次穩定且次日恢復正常才加一變數。 / 收操：慢走＋輕活動度 5 min；"
+        "sat": "ATHLETE DENSITY · A/B/C｜選手部縮量版；RPE 6–7，非全力Max；若前一階兩次未達門檻，維持前階區塊數，不硬追。；暖身：Easy jog／Erg 5 min；動態髖踝、肩、漸進負荷 3 min；疼痛、步態改變、異常疲勞則降階或停。 / 輪替與計分：順序 A → C（共2區塊）；每區塊後 休1 min（最後不另計）；計分 固定任務完成時間＋餘時輸出；同設定才比較；到時間停止；若固定任務用完窗口，縮下一區塊工作量；動作變形、異常不適停止。連續兩次穩定且次日恢復正常才加一變數。 / A · Ski / Snatch：SkiErg 350m；DB Hang Snatch 20次（輕負重、交替）；Run 350m；餘時 Ski 可控輸出；固定任務後最多2min餘時輸出；保留最後30秒緩和。 / C · Row / Wall Ball：RowErg 350m；Wall Ball 6kg 15顆；Run 350–500m；餘時 Row 可控輸出；有效顆數，記分組；若沒做C則不補。 / 收操：慢走＋輕活動度 5 min；"
       },
       "modules": {
         "strengthA": [
@@ -109,7 +109,7 @@
           "UPPER · Push＋Pull／短Easy｜力量維持＋有氧底盤；短跑可分早晚；暖身：Easy jog／Erg 5 min；動態髖踝、肩、漸進負荷 3 min；疼痛、步態改變、異常疲勞則降階或停。 / 上肢力量：Bench Press 3×5–8 RIR2–3；Chest-supported Row 3×8–10；Lat Pulldown 2×8–10；Shoulder Press 2×8；Farmer Carry 2×30–40m，依握力進階；組間休90–150秒；Carry 16–24kg/手依已驗證能力，非力竭。 / 有氧（可拆分）：Easy Run 25–30 min RPE2–3；若腿累，改步行或省略；不補跑。 / 收操：慢走＋輕活動度 5 min；"
         ],
         "station": [
-          "ATHLETE DENSITY · A/B/C｜選手部縮量版；RPE 6–7，非全力Max；若前一階兩次未達門檻，維持前階區塊數，不硬追。；暖身：Easy jog／Erg 5 min；動態髖踝、肩、漸進負荷 3 min；疼痛、步態改變、異常疲勞則降階或停。 / A · Ski / Snatch：SkiErg 350m；DB Hang Snatch 20次（輕負重、交替）；Run 350m；餘時 Ski 可控輸出；固定任務後最多2min餘時輸出；保留最後30秒緩和。 / B · Burpee / Carry：Burpee to Plate 12次；Farmer Carry 40m；Run 350–500m；餘時 Burpee 有效動作，RPE上限；原白板Carry單位與折返規格未明；本處方用公尺。 / C · Row / Wall Ball：RowErg 350m；Wall Ball 6kg 15顆；Run 350–500m；餘時 Row 可控輸出；有效顆數，記分組；若沒做C則不補。 / 輪替與計分：順序 ABCABC截取前2區塊；每區塊後 休1 min（最後不另計）；計分 固定任務完成時間＋餘時輸出；同設定才比較；到時間停止；若固定任務用完窗口，縮下一區塊工作量；動作變形、異常不適停止。連續兩次穩定且次日恢復正常才加一變數。 / 收操：慢走＋輕活動度 5 min；"
+          "ATHLETE DENSITY · A/B/C｜選手部縮量版；RPE 6–7，非全力Max；若前一階兩次未達門檻，維持前階區塊數，不硬追。；暖身：Easy jog／Erg 5 min；動態髖踝、肩、漸進負荷 3 min；疼痛、步態改變、異常疲勞則降階或停。 / 輪替與計分：順序 A → C（共2區塊）；每區塊後 休1 min（最後不另計）；計分 固定任務完成時間＋餘時輸出；同設定才比較；到時間停止；若固定任務用完窗口，縮下一區塊工作量；動作變形、異常不適停止。連續兩次穩定且次日恢復正常才加一變數。 / A · Ski / Snatch：SkiErg 350m；DB Hang Snatch 20次（輕負重、交替）；Run 350m；餘時 Ski 可控輸出；固定任務後最多2min餘時輸出；保留最後30秒緩和。 / C · Row / Wall Ball：RowErg 350m；Wall Ball 6kg 15顆；Run 350–500m；餘時 Row 可控輸出；有效顆數，記分組；若沒做C則不補。 / 收操：慢走＋輕活動度 5 min；"
         ],
         "qualityRun": "Petra Interval · 品質跑｜RPE7–8上限，均速完成；不追最快單圈；暖身：Easy jog＋動態 10 min； / 主課：4×1000m 4:50–5:05/km；組間恢復 90–150秒／依Petra教練；先均速，若未恢復減為3趟；若Petra課表不同，以當日課取代，不另做；若週三硬WOD，今天Easy或休息。 / 收操：Easy jog／walk 10 min；",
         "longEasy": "RECOVERY · 週日低強度｜12/9–10負荷610；近期恢復未完整同步；選配：Easy Run／Bike 25–35min，RPE2–3；睡眠、腿部、步態正常才做；否則完整休息。",
@@ -139,7 +139,7 @@
         "wed": "WB TECH · 或 Petra WOD替代｜技術日不是第三堂硬課；Wall Ball 6kg／3m：有效短組 4×10；休60–90秒，RPE≤5–6；同週Hybrid與WOD顆數合計，膝肩無痛才做。 / Easy Erg／Mobility：Ski／Row Easy RPE2–3；若參加Petra硬WOD，替代週四間歇，週六縮至RPE5–6或休息。",
         "thu": "Petra Interval · 品質跑｜RPE7–8上限，均速完成；不追最快單圈；暖身：Easy jog＋動態 10 min； / 主課：3×1500m 4:50–5:05/km；組間恢復 90–150秒／依Petra教練；首趟保守；上週正常恢復才增加總量；若Petra課表不同，以當日課取代，不另做；若週三硬WOD，今天Easy或休息。 / 收操：Easy jog／walk 10 min；",
         "fri": "完整休息｜恢復優先，不補課；",
-        "sat": "ATHLETE DENSITY · A/B/C｜選手部縮量版；RPE 6–7，非全力Max；暖身：Easy jog／Erg 5 min；動態髖踝、肩、漸進負荷 3 min；疼痛、步態改變、異常疲勞則降階或停。 / A · Ski / Snatch：SkiErg 350m；DB Hang Snatch 20次（輕負重、交替）；Run 350m；餘時 Ski 可控輸出；固定任務後最多2min餘時輸出；保留最後30秒緩和。 / B · Burpee / Carry：Burpee to Plate 12次；Farmer Carry 40m；Run 350–500m；餘時 Burpee 有效動作，RPE上限；原白板Carry單位與折返規格未明；本處方用公尺。 / C · Row / Wall Ball：RowErg 350m；Wall Ball 6kg 15顆；Run 350–500m；餘時 Row 可控輸出；有效顆數，記分組；若沒做C則不補。 / 輪替與計分：順序 ABCABC截取前3區塊；每區塊後 休1 min（最後不另計）；計分 固定任務完成時間＋餘時輸出；同設定才比較；到時間停止；若固定任務用完窗口，縮下一區塊工作量；動作變形、異常不適停止。連續兩次穩定且次日恢復正常才加一變數。 / 收操：慢走＋輕活動度 5 min；"
+        "sat": "ATHLETE DENSITY · A/B/C｜選手部縮量版；RPE 6–7，非全力Max；暖身：Easy jog／Erg 5 min；動態髖踝、肩、漸進負荷 3 min；疼痛、步態改變、異常疲勞則降階或停。 / 輪替與計分：順序 A → B → C（共3區塊）；每區塊後 休1 min（最後不另計）；計分 固定任務完成時間＋餘時輸出；同設定才比較；到時間停止；若固定任務用完窗口，縮下一區塊工作量；動作變形、異常不適停止。連續兩次穩定且次日恢復正常才加一變數。 / A · Ski / Snatch：SkiErg 350m；DB Hang Snatch 20次（輕負重、交替）；Run 350m；餘時 Ski 可控輸出；固定任務後最多2min餘時輸出；保留最後30秒緩和。 / B · Burpee / Carry：Burpee to Plate 12次；Farmer Carry 40m；Run 350–500m；餘時 Burpee 有效動作，RPE上限；原白板Carry單位與折返規格未明；本處方用公尺。 / C · Row / Wall Ball：RowErg 350m；Wall Ball 6kg 15顆；Run 350–500m；餘時 Row 可控輸出；有效顆數，記分組；若沒做C則不補。 / 收操：慢走＋輕活動度 5 min；"
       },
       "modules": {
         "strengthA": [
@@ -149,7 +149,7 @@
           "UPPER · Push＋Pull／短Easy｜力量維持＋有氧底盤；短跑可分早晚；暖身：Easy jog／Erg 5 min；動態髖踝、肩、漸進負荷 3 min；疼痛、步態改變、異常疲勞則降階或停。 / 上肢力量：Bench Press 3×5–8 RIR2–3；Chest-supported Row 3×8–10；Lat Pulldown 2×8–10；Shoulder Press 2×8；Farmer Carry 2×30–40m，依握力進階；組間休90–150秒；Carry 16–24kg/手依已驗證能力，非力竭。 / 有氧（可拆分）：Easy Run 25–30 min RPE2–3；若腿累，改步行或省略；不補跑。 / 收操：慢走＋輕活動度 5 min；"
         ],
         "station": [
-          "ATHLETE DENSITY · A/B/C｜選手部縮量版；RPE 6–7，非全力Max；暖身：Easy jog／Erg 5 min；動態髖踝、肩、漸進負荷 3 min；疼痛、步態改變、異常疲勞則降階或停。 / A · Ski / Snatch：SkiErg 350m；DB Hang Snatch 20次（輕負重、交替）；Run 350m；餘時 Ski 可控輸出；固定任務後最多2min餘時輸出；保留最後30秒緩和。 / B · Burpee / Carry：Burpee to Plate 12次；Farmer Carry 40m；Run 350–500m；餘時 Burpee 有效動作，RPE上限；原白板Carry單位與折返規格未明；本處方用公尺。 / C · Row / Wall Ball：RowErg 350m；Wall Ball 6kg 15顆；Run 350–500m；餘時 Row 可控輸出；有效顆數，記分組；若沒做C則不補。 / 輪替與計分：順序 ABCABC截取前3區塊；每區塊後 休1 min（最後不另計）；計分 固定任務完成時間＋餘時輸出；同設定才比較；到時間停止；若固定任務用完窗口，縮下一區塊工作量；動作變形、異常不適停止。連續兩次穩定且次日恢復正常才加一變數。 / 收操：慢走＋輕活動度 5 min；"
+          "ATHLETE DENSITY · A/B/C｜選手部縮量版；RPE 6–7，非全力Max；暖身：Easy jog／Erg 5 min；動態髖踝、肩、漸進負荷 3 min；疼痛、步態改變、異常疲勞則降階或停。 / 輪替與計分：順序 A → B → C（共3區塊）；每區塊後 休1 min（最後不另計）；計分 固定任務完成時間＋餘時輸出；同設定才比較；到時間停止；若固定任務用完窗口，縮下一區塊工作量；動作變形、異常不適停止。連續兩次穩定且次日恢復正常才加一變數。 / A · Ski / Snatch：SkiErg 350m；DB Hang Snatch 20次（輕負重、交替）；Run 350m；餘時 Ski 可控輸出；固定任務後最多2min餘時輸出；保留最後30秒緩和。 / B · Burpee / Carry：Burpee to Plate 12次；Farmer Carry 40m；Run 350–500m；餘時 Burpee 有效動作，RPE上限；原白板Carry單位與折返規格未明；本處方用公尺。 / C · Row / Wall Ball：RowErg 350m；Wall Ball 6kg 15顆；Run 350–500m；餘時 Row 可控輸出；有效顆數，記分組；若沒做C則不補。 / 收操：慢走＋輕活動度 5 min；"
         ],
         "qualityRun": "Petra Interval · 品質跑｜RPE7–8上限，均速完成；不追最快單圈；暖身：Easy jog＋動態 10 min； / 主課：3×1500m 4:50–5:05/km；組間恢復 90–150秒／依Petra教練；首趟保守；上週正常恢復才增加總量；若Petra課表不同，以當日課取代，不另做；若週三硬WOD，今天Easy或休息。 / 收操：Easy jog／walk 10 min；",
         "longEasy": "LONG EASY RUN｜RPE2–3；完整句子交談；心率130–145僅觀察；連續有氧：Easy Run 50 min；先慢後穩；必要時跑走。若前一日Hybrid後腿部疲勞，縮短或休息。",
@@ -258,7 +258,7 @@
         "wed": "WB TECH · 或 Petra WOD替代｜技術日不是第三堂硬課；Wall Ball 6kg／3m：有效短組 4×12；休60–90秒，RPE≤5–6；同週Hybrid與WOD顆數合計，膝肩無痛才做。 / Easy Erg／Mobility：Ski／Row Easy RPE2–3；若參加Petra硬WOD，替代週四間歇，週六縮至RPE5–6或休息。",
         "thu": "Petra Interval · 品質跑｜RPE7–8上限，均速完成；不追最快單圈；暖身：Easy jog＋動態 10 min； / 主課：3×8min Tempo RPE6–7，約4:55–5:15/km起；組間恢復 90–150秒／依Petra教練；非實測閾值；依呼吸調整；若Petra課表不同，以當日課取代，不另做；若週三硬WOD，今天Easy或休息。 / 收操：Easy jog／walk 10 min；",
         "fri": "完整休息｜恢復優先，不補課；",
-        "sat": "ATHLETE DENSITY · A/B/C｜選手部縮量版；RPE 7，非全力Max；暖身：Easy jog／Erg 5 min；動態髖踝、肩、漸進負荷 3 min；疼痛、步態改變、異常疲勞則降階或停。 / A · Ski / Snatch：SkiErg 500m；DB Hang Snatch 25–30次（技術重量）；Run 350–500m；餘時 Ski 可控輸出；固定任務後最多2min餘時輸出；保留最後30秒緩和。 / B · Burpee / Carry：Burpee to Plate 15–20次；Farmer Carry 60m；Run 350–500m；餘時 Burpee 有效動作，RPE上限；原白板Carry單位與折返規格未明；本處方用公尺。 / C · Row / Wall Ball：RowErg 500m；Wall Ball 6kg 20–25顆；Run 350–500m；餘時 Row 可控輸出；有效顆數，記分組；若沒做C則不補。 / 輪替與計分：順序 ABCABC截取前3區塊；每區塊後 休1 min（最後不另計）；計分 固定任務完成時間＋餘時輸出；同設定才比較；到時間停止；若固定任務用完窗口，縮下一區塊工作量；動作變形、異常不適停止。連續兩次穩定且次日恢復正常才加一變數。 / 收操：慢走＋輕活動度 5 min；"
+        "sat": "ATHLETE DENSITY · A/B/C｜選手部縮量版；RPE 7，非全力Max；暖身：Easy jog／Erg 5 min；動態髖踝、肩、漸進負荷 3 min；疼痛、步態改變、異常疲勞則降階或停。 / 輪替與計分：順序 A → B → C（共3區塊）；每區塊後 休1 min（最後不另計）；計分 固定任務完成時間＋餘時輸出；同設定才比較；到時間停止；若固定任務用完窗口，縮下一區塊工作量；動作變形、異常不適停止。連續兩次穩定且次日恢復正常才加一變數。 / A · Ski / Snatch：SkiErg 500m；DB Hang Snatch 25–30次（技術重量）；Run 350–500m；餘時 Ski 可控輸出；固定任務後最多2min餘時輸出；保留最後30秒緩和。 / B · Burpee / Carry：Burpee to Plate 15–20次；Farmer Carry 60m；Run 350–500m；餘時 Burpee 有效動作，RPE上限；原白板Carry單位與折返規格未明；本處方用公尺。 / C · Row / Wall Ball：RowErg 500m；Wall Ball 6kg 20–25顆；Run 350–500m；餘時 Row 可控輸出；有效顆數，記分組；若沒做C則不補。 / 收操：慢走＋輕活動度 5 min；"
       },
       "modules": {
         "strengthA": [
@@ -268,7 +268,7 @@
           "UPPER · Push＋Pull／短Easy｜力量維持＋有氧底盤；短跑可分早晚；暖身：Easy jog／Erg 5 min；動態髖踝、肩、漸進負荷 3 min；疼痛、步態改變、異常疲勞則降階或停。 / 上肢力量：Bench Press 3×5–8 RIR2–3；Chest-supported Row 3×8–10；Lat Pulldown 2×8–10；Shoulder Press 2×8；Farmer Carry 2×30–40m，依握力進階；組間休90–150秒；Carry 16–24kg/手依已驗證能力，非力竭。 / 有氧（可拆分）：Easy Run 25–30 min RPE2–3；若腿累，改步行或省略；不補跑。 / 收操：慢走＋輕活動度 5 min；"
         ],
         "station": [
-          "ATHLETE DENSITY · A/B/C｜選手部縮量版；RPE 7，非全力Max；暖身：Easy jog／Erg 5 min；動態髖踝、肩、漸進負荷 3 min；疼痛、步態改變、異常疲勞則降階或停。 / A · Ski / Snatch：SkiErg 500m；DB Hang Snatch 25–30次（技術重量）；Run 350–500m；餘時 Ski 可控輸出；固定任務後最多2min餘時輸出；保留最後30秒緩和。 / B · Burpee / Carry：Burpee to Plate 15–20次；Farmer Carry 60m；Run 350–500m；餘時 Burpee 有效動作，RPE上限；原白板Carry單位與折返規格未明；本處方用公尺。 / C · Row / Wall Ball：RowErg 500m；Wall Ball 6kg 20–25顆；Run 350–500m；餘時 Row 可控輸出；有效顆數，記分組；若沒做C則不補。 / 輪替與計分：順序 ABCABC截取前3區塊；每區塊後 休1 min（最後不另計）；計分 固定任務完成時間＋餘時輸出；同設定才比較；到時間停止；若固定任務用完窗口，縮下一區塊工作量；動作變形、異常不適停止。連續兩次穩定且次日恢復正常才加一變數。 / 收操：慢走＋輕活動度 5 min；"
+          "ATHLETE DENSITY · A/B/C｜選手部縮量版；RPE 7，非全力Max；暖身：Easy jog／Erg 5 min；動態髖踝、肩、漸進負荷 3 min；疼痛、步態改變、異常疲勞則降階或停。 / 輪替與計分：順序 A → B → C（共3區塊）；每區塊後 休1 min（最後不另計）；計分 固定任務完成時間＋餘時輸出；同設定才比較；到時間停止；若固定任務用完窗口，縮下一區塊工作量；動作變形、異常不適停止。連續兩次穩定且次日恢復正常才加一變數。 / A · Ski / Snatch：SkiErg 500m；DB Hang Snatch 25–30次（技術重量）；Run 350–500m；餘時 Ski 可控輸出；固定任務後最多2min餘時輸出；保留最後30秒緩和。 / B · Burpee / Carry：Burpee to Plate 15–20次；Farmer Carry 60m；Run 350–500m；餘時 Burpee 有效動作，RPE上限；原白板Carry單位與折返規格未明；本處方用公尺。 / C · Row / Wall Ball：RowErg 500m；Wall Ball 6kg 20–25顆；Run 350–500m；餘時 Row 可控輸出；有效顆數，記分組；若沒做C則不補。 / 收操：慢走＋輕活動度 5 min；"
         ],
         "qualityRun": "Petra Interval · 品質跑｜RPE7–8上限，均速完成；不追最快單圈；暖身：Easy jog＋動態 10 min； / 主課：3×8min Tempo RPE6–7，約4:55–5:15/km起；組間恢復 90–150秒／依Petra教練；非實測閾值；依呼吸調整；若Petra課表不同，以當日課取代，不另做；若週三硬WOD，今天Easy或休息。 / 收操：Easy jog／walk 10 min；",
         "longEasy": "LONG EASY RUN｜RPE2–3；完整句子交談；心率130–145僅觀察；連續有氧：Easy Run 55 min；先慢後穩；必要時跑走。若前一日Hybrid後腿部疲勞，縮短或休息。",
@@ -298,7 +298,7 @@
         "wed": "WB TECH · 或 Petra WOD替代｜技術日不是第三堂硬課；Wall Ball 6kg／3m：有效短組 4×12；休60–90秒，RPE≤5–6；同週Hybrid與WOD顆數合計，膝肩無痛才做。 / Easy Erg／Mobility：Ski／Row Easy RPE2–3；若參加Petra硬WOD，替代週四間歇，週六縮至RPE5–6或休息。",
         "thu": "Petra Interval · 品質跑｜RPE7–8上限，均速完成；不追最快單圈；暖身：Easy jog＋動態 10 min； / 主課：4×1200m 4:45–5:00/km；組間恢復 90–150秒／依Petra教練；前階段穩定才用此配速；否則4:50–5:05；若Petra課表不同，以當日課取代，不另做；若週三硬WOD，今天Easy或休息。 / 收操：Easy jog／walk 10 min；",
         "fri": "完整休息｜恢復優先，不補課；",
-        "sat": "ATHLETE DENSITY · A/B/C｜選手部縮量版；RPE 7–8，非全力Max；暖身：Easy jog／Erg 5 min；動態髖踝、肩、漸進負荷 3 min；疼痛、步態改變、異常疲勞則降階或停。 / A · Ski / Snatch：SkiErg 500m；DB Hang Snatch 25–30次（技術重量）；Run 350–500m；餘時 Ski 可控輸出；固定任務後最多2min餘時輸出；保留最後30秒緩和。 / B · Burpee / Carry：Burpee to Plate 15–20次；Farmer Carry 60m；Run 350–500m；餘時 Burpee 有效動作，RPE上限；原白板Carry單位與折返規格未明；本處方用公尺。 / C · Row / Wall Ball：RowErg 500m；Wall Ball 6kg 20–25顆；Run 350–500m；餘時 Row 可控輸出；有效顆數，記分組；若沒做C則不補。 / 輪替與計分：順序 ABCABC截取前4區塊；每區塊後 休1 min（最後不另計）；計分 固定任務完成時間＋餘時輸出；同設定才比較；到時間停止；若固定任務用完窗口，縮下一區塊工作量；動作變形、異常不適停止。連續兩次穩定且次日恢復正常才加一變數。 / 收操：慢走＋輕活動度 5 min；"
+        "sat": "ATHLETE DENSITY · A/B/C｜選手部縮量版；RPE 7–8，非全力Max；暖身：Easy jog／Erg 5 min；動態髖踝、肩、漸進負荷 3 min；疼痛、步態改變、異常疲勞則降階或停。 / 輪替與計分：順序 A → B → C → A（共4區塊）；每區塊後 休1 min（最後不另計）；計分 固定任務完成時間＋餘時輸出；同設定才比較；到時間停止；若固定任務用完窗口，縮下一區塊工作量；動作變形、異常不適停止。連續兩次穩定且次日恢復正常才加一變數。 / A · Ski / Snatch：SkiErg 500m；DB Hang Snatch 25–30次（技術重量）；Run 350–500m；餘時 Ski 可控輸出；固定任務後最多2min餘時輸出；保留最後30秒緩和。 / B · Burpee / Carry：Burpee to Plate 15–20次；Farmer Carry 60m；Run 350–500m；餘時 Burpee 有效動作，RPE上限；原白板Carry單位與折返規格未明；本處方用公尺。 / C · Row / Wall Ball：RowErg 500m；Wall Ball 6kg 20–25顆；Run 350–500m；餘時 Row 可控輸出；有效顆數，記分組；若沒做C則不補。 / 收操：慢走＋輕活動度 5 min；"
       },
       "modules": {
         "strengthA": [
@@ -308,7 +308,7 @@
           "UPPER · Push＋Pull／短Easy｜力量維持＋有氧底盤；短跑可分早晚；暖身：Easy jog／Erg 5 min；動態髖踝、肩、漸進負荷 3 min；疼痛、步態改變、異常疲勞則降階或停。 / 上肢力量：Bench Press 3×5–8 RIR2–3；Chest-supported Row 3×8–10；Lat Pulldown 2×8–10；Shoulder Press 2×8；Farmer Carry 2×30–40m，依握力進階；組間休90–150秒；Carry 16–24kg/手依已驗證能力，非力竭。 / 有氧（可拆分）：Easy Run 25–30 min RPE2–3；若腿累，改步行或省略；不補跑。 / 收操：慢走＋輕活動度 5 min；"
         ],
         "station": [
-          "ATHLETE DENSITY · A/B/C｜選手部縮量版；RPE 7–8，非全力Max；暖身：Easy jog／Erg 5 min；動態髖踝、肩、漸進負荷 3 min；疼痛、步態改變、異常疲勞則降階或停。 / A · Ski / Snatch：SkiErg 500m；DB Hang Snatch 25–30次（技術重量）；Run 350–500m；餘時 Ski 可控輸出；固定任務後最多2min餘時輸出；保留最後30秒緩和。 / B · Burpee / Carry：Burpee to Plate 15–20次；Farmer Carry 60m；Run 350–500m；餘時 Burpee 有效動作，RPE上限；原白板Carry單位與折返規格未明；本處方用公尺。 / C · Row / Wall Ball：RowErg 500m；Wall Ball 6kg 20–25顆；Run 350–500m；餘時 Row 可控輸出；有效顆數，記分組；若沒做C則不補。 / 輪替與計分：順序 ABCABC截取前4區塊；每區塊後 休1 min（最後不另計）；計分 固定任務完成時間＋餘時輸出；同設定才比較；到時間停止；若固定任務用完窗口，縮下一區塊工作量；動作變形、異常不適停止。連續兩次穩定且次日恢復正常才加一變數。 / 收操：慢走＋輕活動度 5 min；"
+          "ATHLETE DENSITY · A/B/C｜選手部縮量版；RPE 7–8，非全力Max；暖身：Easy jog／Erg 5 min；動態髖踝、肩、漸進負荷 3 min；疼痛、步態改變、異常疲勞則降階或停。 / 輪替與計分：順序 A → B → C → A（共4區塊）；每區塊後 休1 min（最後不另計）；計分 固定任務完成時間＋餘時輸出；同設定才比較；到時間停止；若固定任務用完窗口，縮下一區塊工作量；動作變形、異常不適停止。連續兩次穩定且次日恢復正常才加一變數。 / A · Ski / Snatch：SkiErg 500m；DB Hang Snatch 25–30次（技術重量）；Run 350–500m；餘時 Ski 可控輸出；固定任務後最多2min餘時輸出；保留最後30秒緩和。 / B · Burpee / Carry：Burpee to Plate 15–20次；Farmer Carry 60m；Run 350–500m；餘時 Burpee 有效動作，RPE上限；原白板Carry單位與折返規格未明；本處方用公尺。 / C · Row / Wall Ball：RowErg 500m；Wall Ball 6kg 20–25顆；Run 350–500m；餘時 Row 可控輸出；有效顆數，記分組；若沒做C則不補。 / 收操：慢走＋輕活動度 5 min；"
         ],
         "qualityRun": "Petra Interval · 品質跑｜RPE7–8上限，均速完成；不追最快單圈；暖身：Easy jog＋動態 10 min； / 主課：4×1200m 4:45–5:00/km；組間恢復 90–150秒／依Petra教練；前階段穩定才用此配速；否則4:50–5:05；若Petra課表不同，以當日課取代，不另做；若週三硬WOD，今天Easy或休息。 / 收操：Easy jog／walk 10 min；",
         "longEasy": "LONG EASY RUN｜RPE2–3；完整句子交談；心率130–145僅觀察；連續有氧：Easy Run 55 min；先慢後穩；必要時跑走。若前一日Hybrid後腿部疲勞，縮短或休息。",
@@ -338,7 +338,7 @@
         "wed": "WB TECH · 或 Petra WOD替代｜技術日不是第三堂硬課；Wall Ball 6kg／3m：有效短組 3×12；休60–90秒，RPE≤5–6；同週Hybrid與WOD顆數合計，膝肩無痛才做。 / Easy Erg／Mobility：Ski／Row Easy RPE2–3；若參加Petra硬WOD，替代週四間歇，週六縮至RPE5–6或休息。",
         "thu": "Petra Interval · 品質跑｜RPE7–8上限，均速完成；不追最快單圈；暖身：Easy jog＋動態 10 min； / 主課：3×1500m 4:45–5:00/km；組間恢復 90–150秒／依Petra教練；如果Hybrid進階，本週只做3趟RPE6–7；若Petra課表不同，以當日課取代，不另做；若週三硬WOD，今天Easy或休息。 / 收操：Easy jog／walk 10 min；",
         "fri": "完整休息｜恢復優先，不補課；",
-        "sat": "ATHLETE DENSITY · A/B/C｜選手部縮量版；RPE 7–8，非全力Max；若前一階兩次未達門檻，維持前階區塊數，不硬追。；暖身：Easy jog／Erg 5 min；動態髖踝、肩、漸進負荷 3 min；疼痛、步態改變、異常疲勞則降階或停。 / A · Ski / Snatch：SkiErg 500m；DB Hang Snatch 25–30次（技術重量）；Run 350–500m；餘時 Ski 可控輸出；固定任務後最多2min餘時輸出；保留最後30秒緩和。 / B · Burpee / Carry：Burpee to Plate 15–20次；Farmer Carry 60m；Run 350–500m；餘時 Burpee 有效動作，RPE上限；原白板Carry單位與折返規格未明；本處方用公尺。 / C · Row / Wall Ball：RowErg 500m；Wall Ball 6kg 20–25顆；Run 350–500m；餘時 Row 可控輸出；有效顆數，記分組；若沒做C則不補。 / 輪替與計分：順序 ABCABC截取前5區塊；每區塊後 休1 min（最後不另計）；計分 固定任務完成時間＋餘時輸出；同設定才比較；到時間停止；若固定任務用完窗口，縮下一區塊工作量；動作變形、異常不適停止。連續兩次穩定且次日恢復正常才加一變數。 五區塊僅在此前3–4區塊已兩次穩定時執行，否則3–4區塊；第六區塊不列必做。 / 收操：慢走＋輕活動度 5 min；"
+        "sat": "ATHLETE DENSITY · A/B/C｜選手部縮量版；RPE 7–8，非全力Max；若前一階兩次未達門檻，維持前階區塊數，不硬追。；暖身：Easy jog／Erg 5 min；動態髖踝、肩、漸進負荷 3 min；疼痛、步態改變、異常疲勞則降階或停。 / 輪替與計分：順序 A → B → C → A → B（共5區塊）；每區塊後 休1 min（最後不另計）；計分 固定任務完成時間＋餘時輸出；同設定才比較；到時間停止；若固定任務用完窗口，縮下一區塊工作量；動作變形、異常不適停止。連續兩次穩定且次日恢復正常才加一變數。 五區塊僅在此前3–4區塊已兩次穩定時執行，否則3–4區塊；第六區塊不列必做。 / A · Ski / Snatch：SkiErg 500m；DB Hang Snatch 25–30次（技術重量）；Run 350–500m；餘時 Ski 可控輸出；固定任務後最多2min餘時輸出；保留最後30秒緩和。 / B · Burpee / Carry：Burpee to Plate 15–20次；Farmer Carry 60m；Run 350–500m；餘時 Burpee 有效動作，RPE上限；原白板Carry單位與折返規格未明；本處方用公尺。 / C · Row / Wall Ball：RowErg 500m；Wall Ball 6kg 20–25顆；Run 350–500m；餘時 Row 可控輸出；有效顆數，記分組；若沒做C則不補。 / 收操：慢走＋輕活動度 5 min；"
       },
       "modules": {
         "strengthA": [
@@ -348,7 +348,7 @@
           "UPPER · Push＋Pull／短Easy｜力量維持＋有氧底盤；短跑可分早晚；暖身：Easy jog／Erg 5 min；動態髖踝、肩、漸進負荷 3 min；疼痛、步態改變、異常疲勞則降階或停。 / 上肢力量：Bench Press 3×5–8 RIR2–3；Chest-supported Row 3×8–10；Lat Pulldown 2×8–10；Shoulder Press 2×8；Farmer Carry 2×30–40m，依握力進階；組間休90–150秒；Carry 16–24kg/手依已驗證能力，非力竭。 / 有氧（可拆分）：Easy Run 25–30 min RPE2–3；若腿累，改步行或省略；不補跑。 / 收操：慢走＋輕活動度 5 min；"
         ],
         "station": [
-          "ATHLETE DENSITY · A/B/C｜選手部縮量版；RPE 7–8，非全力Max；若前一階兩次未達門檻，維持前階區塊數，不硬追。；暖身：Easy jog／Erg 5 min；動態髖踝、肩、漸進負荷 3 min；疼痛、步態改變、異常疲勞則降階或停。 / A · Ski / Snatch：SkiErg 500m；DB Hang Snatch 25–30次（技術重量）；Run 350–500m；餘時 Ski 可控輸出；固定任務後最多2min餘時輸出；保留最後30秒緩和。 / B · Burpee / Carry：Burpee to Plate 15–20次；Farmer Carry 60m；Run 350–500m；餘時 Burpee 有效動作，RPE上限；原白板Carry單位與折返規格未明；本處方用公尺。 / C · Row / Wall Ball：RowErg 500m；Wall Ball 6kg 20–25顆；Run 350–500m；餘時 Row 可控輸出；有效顆數，記分組；若沒做C則不補。 / 輪替與計分：順序 ABCABC截取前5區塊；每區塊後 休1 min（最後不另計）；計分 固定任務完成時間＋餘時輸出；同設定才比較；到時間停止；若固定任務用完窗口，縮下一區塊工作量；動作變形、異常不適停止。連續兩次穩定且次日恢復正常才加一變數。 五區塊僅在此前3–4區塊已兩次穩定時執行，否則3–4區塊；第六區塊不列必做。 / 收操：慢走＋輕活動度 5 min；"
+          "ATHLETE DENSITY · A/B/C｜選手部縮量版；RPE 7–8，非全力Max；若前一階兩次未達門檻，維持前階區塊數，不硬追。；暖身：Easy jog／Erg 5 min；動態髖踝、肩、漸進負荷 3 min；疼痛、步態改變、異常疲勞則降階或停。 / 輪替與計分：順序 A → B → C → A → B（共5區塊）；每區塊後 休1 min（最後不另計）；計分 固定任務完成時間＋餘時輸出；同設定才比較；到時間停止；若固定任務用完窗口，縮下一區塊工作量；動作變形、異常不適停止。連續兩次穩定且次日恢復正常才加一變數。 五區塊僅在此前3–4區塊已兩次穩定時執行，否則3–4區塊；第六區塊不列必做。 / A · Ski / Snatch：SkiErg 500m；DB Hang Snatch 25–30次（技術重量）；Run 350–500m；餘時 Ski 可控輸出；固定任務後最多2min餘時輸出；保留最後30秒緩和。 / B · Burpee / Carry：Burpee to Plate 15–20次；Farmer Carry 60m；Run 350–500m；餘時 Burpee 有效動作，RPE上限；原白板Carry單位與折返規格未明；本處方用公尺。 / C · Row / Wall Ball：RowErg 500m；Wall Ball 6kg 20–25顆；Run 350–500m；餘時 Row 可控輸出；有效顆數，記分組；若沒做C則不補。 / 收操：慢走＋輕活動度 5 min；"
         ],
         "qualityRun": "Petra Interval · 品質跑｜RPE7–8上限，均速完成；不追最快單圈；暖身：Easy jog＋動態 10 min； / 主課：3×1500m 4:45–5:00/km；組間恢復 90–150秒／依Petra教練；如果Hybrid進階，本週只做3趟RPE6–7；若Petra課表不同，以當日課取代，不另做；若週三硬WOD，今天Easy或休息。 / 收操：Easy jog／walk 10 min；",
         "longEasy": "LONG EASY RUN｜RPE2–3；完整句子交談；心率130–145僅觀察；連續有氧：Easy Run 55 min；先慢後穩；必要時跑走。若前一日Hybrid後腿部疲勞，縮短或休息。",
@@ -574,18 +574,15 @@
       "任何痛、腫脹、步態變化或異常疲勞停止/降階；睡眠及個人HRV/RHR趨勢作輔助，不由單一數值決定。",
       "週四品質跑、週六Hybrid；週三WOD替代而非疊加。W14週三休息，週五／六受控雙日彩排。",
       "主動作工作組前逐步熱身，深蹲／硬舉／臥推組間休2–3min（必要時3–4min），輔助休60–120秒；主動作RIR2–3，減量RIR4，非力竭。連續2次全部工作組到達次數上限且RIR≥2、動作品質及次日恢復良好，下次才加最小槓片或1–2次（不可同時加）。同動作、同器械、同重量口徑才比較；Garmin FIT原始動作名可能誤判，不以其重量推算1RM。",
-      "兩日備案（取代PPL，不額外加課）：日A 深蹲3×5–6、RDL 2×6–8、臥推3×6–8、分腿蹲2×6/側、提踵2×10–12，WB末段；日B 下拉3×6–10、胸托划船3×8–10、上斜DB Press 2–3×8–10、肩推2×8、Farmer Carry 2×30m；均RIR2–3。重建／減量週按當週PPL較低組數及RIR4調整；不得與PPL並做。",
       "無安全跑道／跑步機時，跑段以等時間Easy Row或Ski替代（避免與下一站用同一台時，可連續但記為Erg），RPE5–6；不宣稱是真正跑站。",
       "Sled Push 按地面阻力與姿勢選重量，記錄雪橇自重及加片；Pull未確認有繩及場地，若沒有改Cable Row或DB Row 2×8–10（僅肌群替代，不等同雪橇拉）。",
-      "兩次World Gym WB為正常週預設、非額外兩堂硬課；與Petra/Hybrid同週合計。若腿日EMOM影響動作品質，週一改短組、週三無WOD且與週一及週六約隔48h才做EMOM（取代週五短組）；如週三有硬WOD或已做大量WB，取消/縮減週五或EMOM，勿追補。週五只做輕技巧RPE≤5，若隔日Hybrid或肩腿疲勞則省略；若EMOM RPE>7，降階或視為當週品質課替代其他硬課。",
       "記錄每區塊完成時間、剩餘休息、Erg split、實際負重、WB有效次數、BBJ距離及下次恢復；不把預估當實際。",
       "Easy/Long Easy：RPE2–3、完整說話優先；平路先試6:55–7:45/km、心率130–140觀察而非生理Z2；若心率持續上升且呼吸吃力則放慢或跑走30–60秒；每2週同路線同強度比較配速/心率，胸帶可協助校準。",
-      "EMOM 6kg，優先合規3m靶：每分鐘開始，剩餘時間休息。連續2次全部有效、每分鐘至少15秒休息、RPE≤7、次日膝/肩無惡化才加1–2次/分鐘或1分鐘（二選一）；當週課表為上限，可重複低階。膝無力影響動作、疼痛、腫脹或不穩即停。未來進階15×6→16–18×6→20×6（120）→20×8（160），非賽前必達；高密度EMOM若RPE>7視為當週品質課，替換其他硬課。",
       "WB技巧：球近胸/下巴，接球順勢下蹲，髖膝伸展帶動球、手臂導向，出球吐氣；蹲深與命中有效；不靠單獨肩部硬推；由側面錄影請教練核對。",
       "HR Push-up：短組保留2–3次，不力竭；逐步2×8→3×8→3×10，若當週Petra已做大量則扣除。記錄有效次數及休息。",
       "Burpee：從每輪5–8個穩定呼吸、短段落地開始；先做有效動作不追速度。PFT的50次burpee不等同HYROX 80m BBJ。",
       "官方2026/27規則：https://maintain.hyrox.com/rulebooks/HYROX_RulebookSingles_EN.pdf 及 Doubles 同季規則；賽前核對主辦方最新版本。",
-      "記錄兩次WB各自有效顆數、每分鐘剩餘秒數、RPE、無效球與隔天膝肩反應。連續兩次EMOM穩定且每分鐘約≥15秒休息、次日無惡化，才增加1–2顆/分鐘或1分鐘（二選一）；不強迫追週上限。疼痛、腫脹、膝軟腳或不穩即停止並評估。"
+      "每週下肢主力＋上肢合併各一堂；若上Petra Strength，取代同肌群處方，不另加重腿。"
     ],
     "equipment": [
       "已確認：Sandbag、Sled Push、RowErg、SkiErg、Wall Ball。",
@@ -595,11 +592,9 @@
       "Sled Pull 尚未重新確認：需要實際有安全繩索與場地的訓練（Petra或其他場地），以替換原課，不把Cable Row當專項已完成。"
     ],
     "wallBallProgress": [
-      "起始8×5（40）→ 8×6（48）或10×5（50）→ 10×6（60）→ 12×6（72）→ 13–15×6（78–90）；依兩次成功門檻，一次只加一變數；中間減量。",
-      "未來進階16–18×6 → 20×6（120）→ 20×8（160）；不是每次要求。",
-      "同一分鐘剩餘≥15秒、全數合規、次日無症狀；失敗即降階。腿日、Petra與Hybrid共用週預算。",
-      "正常週預設World Gym A腿日EMOM、B推日輕技巧；兩次World Gym WB為正常週預設、非額外兩堂硬課；與Petra/Hybrid同週合計。若腿日EMOM影響動作品質，週一改短組、週三無WOD且與週一及週六約隔48h才做EMOM（取代週五短組）；如週三有硬WOD或已做大量WB，取消/縮減週五或EMOM，勿追補。週五只做輕技巧RPE≤5，若隔日Hybrid或肩腿疲勞則省略；若EMOM RPE>7，降階或視為當週品質課替代其他硬課。",
-      "記錄兩次WB各自有效顆數、每分鐘剩餘秒數、RPE、無效球與隔天膝肩反應。連續兩次EMOM穩定且每分鐘約≥15秒休息、次日無惡化，才增加1–2顆/分鐘或1分鐘（二選一）；不強迫追週上限。疼痛、腫脹、膝軟腳或不穩即停止並評估。"
+      "先以6kg／3m靶有效短組建立基準：3×10→4×10→4×12；兩次同難度合規、RPE≤6且次日膝肩無惡化才增加。",
+      "週三技術與週六Hybrid共享有效顆數；若週三Petra硬WOD已有大量WB，週六縮量，不補。12/9 75顆為自述課表完成量，重量與有效標準未確認。",
+      "下一次同課表可先試15＋10或13＋12，勿以動作變形追不分組；2月逐步累積30–50顆疲勞下有效球，100顆能力須實測，非必達日期。"
     ],
     "raceStandards": [
       "正式賽事：8×1km Run，每公里之後依序一站；男單Open / Mixed Doubles：Ski 1000m、Sled Push 50m/152kg、Sled Pull 50m/103kg、BBJ 80m、Row 1000m、Carry 200m/2×24kg、Sandbag Lunge 100m/20kg、Wall Ball 100×6kg（男3m、女2.7m）。雪橇含自重。",
@@ -904,6 +899,25 @@
               "note": "疼痛、步態改變、異常疲勞則降階或停。"
             },
             {
+              "title": "輪替與計分",
+              "minutes": 0,
+              "rows": [
+                [
+                  "順序",
+                  "A → C（共2區塊）"
+                ],
+                [
+                  "每區塊後",
+                  "休1 min（最後不另計）"
+                ],
+                [
+                  "計分",
+                  "固定任務完成時間＋餘時輸出；同設定才比較"
+                ]
+              ],
+              "note": "到時間停止；若固定任務用完窗口，縮下一區塊工作量；動作變形、異常不適停止。連續兩次穩定且次日恢復正常才加一變數。"
+            },
+            {
               "title": "A · Ski / Snatch",
               "minutes": 8,
               "rows": [
@@ -927,29 +941,6 @@
               "note": "固定任務後最多2min餘時輸出；保留最後30秒緩和。"
             },
             {
-              "title": "B · Burpee / Carry",
-              "minutes": 8,
-              "rows": [
-                [
-                  "Burpee to Plate",
-                  "12次"
-                ],
-                [
-                  "Farmer Carry",
-                  "40m"
-                ],
-                [
-                  "Run",
-                  "350–500m"
-                ],
-                [
-                  "餘時 Burpee",
-                  "有效動作，RPE上限"
-                ]
-              ],
-              "note": "原白板Carry單位與折返規格未明；本處方用公尺。"
-            },
-            {
               "title": "C · Row / Wall Ball",
               "minutes": 8,
               "rows": [
@@ -971,25 +962,6 @@
                 ]
               ],
               "note": "有效顆數，記分組；若沒做C則不補。"
-            },
-            {
-              "title": "輪替與計分",
-              "minutes": 0,
-              "rows": [
-                [
-                  "順序",
-                  "ABCABC截取前2區塊"
-                ],
-                [
-                  "每區塊後",
-                  "休1 min（最後不另計）"
-                ],
-                [
-                  "計分",
-                  "固定任務完成時間＋餘時輸出；同設定才比較"
-                ]
-              ],
-              "note": "到時間停止；若固定任務用完窗口，縮下一區塊工作量；動作變形、異常不適停止。連續兩次穩定且次日恢復正常才加一變數。"
             },
             {
               "title": "收操",
@@ -1269,6 +1241,25 @@
               "note": "疼痛、步態改變、異常疲勞則降階或停。"
             },
             {
+              "title": "輪替與計分",
+              "minutes": 0,
+              "rows": [
+                [
+                  "順序",
+                  "A → B → C（共3區塊）"
+                ],
+                [
+                  "每區塊後",
+                  "休1 min（最後不另計）"
+                ],
+                [
+                  "計分",
+                  "固定任務完成時間＋餘時輸出；同設定才比較"
+                ]
+              ],
+              "note": "到時間停止；若固定任務用完窗口，縮下一區塊工作量；動作變形、異常不適停止。連續兩次穩定且次日恢復正常才加一變數。"
+            },
+            {
               "title": "A · Ski / Snatch",
               "minutes": 9,
               "rows": [
@@ -1336,25 +1327,6 @@
                 ]
               ],
               "note": "有效顆數，記分組；若沒做C則不補。"
-            },
-            {
-              "title": "輪替與計分",
-              "minutes": 0,
-              "rows": [
-                [
-                  "順序",
-                  "ABCABC截取前3區塊"
-                ],
-                [
-                  "每區塊後",
-                  "休1 min（最後不另計）"
-                ],
-                [
-                  "計分",
-                  "固定任務完成時間＋餘時輸出；同設定才比較"
-                ]
-              ],
-              "note": "到時間停止；若固定任務用完窗口，縮下一區塊工作量；動作變形、異常不適停止。連續兩次穩定且次日恢復正常才加一變數。"
             },
             {
               "title": "收操",
@@ -2200,6 +2172,25 @@
               "note": "疼痛、步態改變、異常疲勞則降階或停。"
             },
             {
+              "title": "輪替與計分",
+              "minutes": 0,
+              "rows": [
+                [
+                  "順序",
+                  "A → B → C（共3區塊）"
+                ],
+                [
+                  "每區塊後",
+                  "休1 min（最後不另計）"
+                ],
+                [
+                  "計分",
+                  "固定任務完成時間＋餘時輸出；同設定才比較"
+                ]
+              ],
+              "note": "到時間停止；若固定任務用完窗口，縮下一區塊工作量；動作變形、異常不適停止。連續兩次穩定且次日恢復正常才加一變數。"
+            },
+            {
               "title": "A · Ski / Snatch",
               "minutes": 9,
               "rows": [
@@ -2267,25 +2258,6 @@
                 ]
               ],
               "note": "有效顆數，記分組；若沒做C則不補。"
-            },
-            {
-              "title": "輪替與計分",
-              "minutes": 0,
-              "rows": [
-                [
-                  "順序",
-                  "ABCABC截取前3區塊"
-                ],
-                [
-                  "每區塊後",
-                  "休1 min（最後不另計）"
-                ],
-                [
-                  "計分",
-                  "固定任務完成時間＋餘時輸出；同設定才比較"
-                ]
-              ],
-              "note": "到時間停止；若固定任務用完窗口，縮下一區塊工作量；動作變形、異常不適停止。連續兩次穩定且次日恢復正常才加一變數。"
             },
             {
               "title": "收操",
@@ -2565,6 +2537,25 @@
               "note": "疼痛、步態改變、異常疲勞則降階或停。"
             },
             {
+              "title": "輪替與計分",
+              "minutes": 0,
+              "rows": [
+                [
+                  "順序",
+                  "A → B → C → A（共4區塊）"
+                ],
+                [
+                  "每區塊後",
+                  "休1 min（最後不另計）"
+                ],
+                [
+                  "計分",
+                  "固定任務完成時間＋餘時輸出；同設定才比較"
+                ]
+              ],
+              "note": "到時間停止；若固定任務用完窗口，縮下一區塊工作量；動作變形、異常不適停止。連續兩次穩定且次日恢復正常才加一變數。"
+            },
+            {
               "title": "A · Ski / Snatch",
               "minutes": 9,
               "rows": [
@@ -2632,25 +2623,6 @@
                 ]
               ],
               "note": "有效顆數，記分組；若沒做C則不補。"
-            },
-            {
-              "title": "輪替與計分",
-              "minutes": 0,
-              "rows": [
-                [
-                  "順序",
-                  "ABCABC截取前4區塊"
-                ],
-                [
-                  "每區塊後",
-                  "休1 min（最後不另計）"
-                ],
-                [
-                  "計分",
-                  "固定任務完成時間＋餘時輸出；同設定才比較"
-                ]
-              ],
-              "note": "到時間停止；若固定任務用完窗口，縮下一區塊工作量；動作變形、異常不適停止。連續兩次穩定且次日恢復正常才加一變數。"
             },
             {
               "title": "收操",
@@ -2930,6 +2902,25 @@
               "note": "疼痛、步態改變、異常疲勞則降階或停。"
             },
             {
+              "title": "輪替與計分",
+              "minutes": 0,
+              "rows": [
+                [
+                  "順序",
+                  "A → B → C → A → B（共5區塊）"
+                ],
+                [
+                  "每區塊後",
+                  "休1 min（最後不另計）"
+                ],
+                [
+                  "計分",
+                  "固定任務完成時間＋餘時輸出；同設定才比較"
+                ]
+              ],
+              "note": "到時間停止；若固定任務用完窗口，縮下一區塊工作量；動作變形、異常不適停止。連續兩次穩定且次日恢復正常才加一變數。 五區塊僅在此前3–4區塊已兩次穩定時執行，否則3–4區塊；第六區塊不列必做。"
+            },
+            {
               "title": "A · Ski / Snatch",
               "minutes": 9,
               "rows": [
@@ -2997,25 +2988,6 @@
                 ]
               ],
               "note": "有效顆數，記分組；若沒做C則不補。"
-            },
-            {
-              "title": "輪替與計分",
-              "minutes": 0,
-              "rows": [
-                [
-                  "順序",
-                  "ABCABC截取前5區塊"
-                ],
-                [
-                  "每區塊後",
-                  "休1 min（最後不另計）"
-                ],
-                [
-                  "計分",
-                  "固定任務完成時間＋餘時輸出；同設定才比較"
-                ]
-              ],
-              "note": "到時間停止；若固定任務用完窗口，縮下一區塊工作量；動作變形、異常不適停止。連續兩次穩定且次日恢復正常才加一變數。 五區塊僅在此前3–4區塊已兩次穩定時執行，否則3–4區塊；第六區塊不列必做。"
             },
             {
               "title": "收操",
