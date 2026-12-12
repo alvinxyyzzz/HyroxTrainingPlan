@@ -423,6 +423,8 @@ function coachWorkout(id,n){
  return make(title,focus,8+mt+at+ft+4,warm+b("02 / 主力力量",mt,a,"主力休2–3分鐘；連續2次達上限且RIR≥2再加重量或次數。")+b("03 / 輔助力量",at,c,note+" 休60–90秒。")+b("04 / HYROX STATION TRAINING",ft,f,fn+" 時間到即停，不壓縮主力休息。",true)+cool);
 }
 function weeklyWod(n){
+ const d=state.coach?.athleteDensity,day=densityDay(n,6);
+ if(day&&d){const ref=d.reference;return card('<div class="courseTitle"><div><div class="eyebrow">ATHLETE DENSITY / 選手部參考</div><h2>'+esc(day.title)+'</h2><p class="sub">已列入本週六主課，不是額外加課。</p></div></div><details class="detailModule"><summary>查看原始白板與進階規則</summary><p class="brief">'+esc(ref.timing+"；"+ref.note)+'</p>'+["A","B","C"].map(k=>'<h3>'+k+'</h3><p class="brief">'+esc(ref[k].join(" → "))+'</p>').join("")+'<p class="brief">'+esc(d.rules.join(" "))+'</p></details><p class="brief">週三硬WOD替代週四間歇；週六依恢復縮量或休息。今日處方請見上方週六課表。</p>');}
  const q={
  3:["ENGINE 20 · 基準",20,"AMRAP", [["RowErg","400m"],["Farmer Carry","40m"],["Run","300m"],["Wall Ball 6kg","10顆"]],"RPE 7–8","總輪數＋有效次數","本週已完成雙間歇與WOD，僅保留處方，不建議本週再執行。"],
  4:["SLED ENGINE",25,"AMRAP",[["Run","400m"],["Sled Push","12.5m"],["SkiErg","350m"],["Wall Ball 6kg","10顆"]],"RPE 7–8","總輪數＋有效次數","雪橇記總重量與地面；以穩定推進為準。本週已安排週三WOD與週四Interval，若兩堂皆完成，不再額外做此硬課；僅供替代其中一堂，或另週使用。"],
@@ -571,7 +573,14 @@ function decemberWeekPlan(n,i){
  if(n===5&&i===0)return make("HYBRID · 站點節奏／Petra 選配","週六腿日後控制強度；補上Erg與跑站轉換",48,b("暖身",8,[["Bike／Row Easy","5 min"],["動態活動","3 min"]])+b("跑站技術",32,[["Easy Run 400m → SkiErg 400m","2輪"],["RowErg 500m → Farmer Carry 40m","2輪"],["Sled Pull","2×12.5m"]],"RPE 5–6；組間休60–90秒，Carry及雪橇採可穩定完成的負重。腿部仍明顯疲勞則用Bike代跑或改低衝擊Erg。若上Petra課就取代此課；不連兩天做全力WOD。",true)+b("收操",8,[["慢走／活動度","8 min"]],"下週一腿部課視週末恢復調整。"),"Hybrid");
  return null;
 }
+function densityDay(n,i){
+ const q=state.coach?.athleteDensity?.days?.["W"+String(n).padStart(2,"0")]?.[i];
+ if(!q)return null;
+ return {...q,html:q.blocks.map(z=>vBlock(z.title,z.minutes,z.rows,z.note||"",q.short==="Hybrid"||q.short==="Interval")).join("")+(q.min===0?"<p class='brief'>完整休息，不補課。</p>":"")};
+}
 function plannedDay(n,i){
+ const density=densityDay(n,i);if(density)return density;
+ if(n===4&&i===6)return {title:"RECOVERY CHECK · 恢復或技巧",short:"Easy／Rest",focus:"12/9–10兩日高負荷；不追補課",min:30,html:vBlock("恢復閘門",30,[["Easy Bike／Walk","20–30 min"],["若已完全恢復","輕站點技術，不力竭"]],"無痛且步態正常才做；睡眠不足或腿部疲勞直接休息。")};
  const override=decemberWeekPlan(n,i);if(override)return override;
  const p=coachWeek(n).find(z=>z.day===i);
  if(n<4)return {title:"無訓練紀錄",short:"—",focus:"尚無可核對的實際成果",min:null,html:""};
@@ -594,11 +603,11 @@ function simpleDay(n,x,i,p){
  if(n<4&&!actual)return "";
  const q=actual||plannedDay(n,i);if(!q)return "";
  const status=actual?(actual.hasActual?"實績":"白板"):dt<state.today?"尚無實績":"課表",today=dt===state.today;
- if(n===4){classes[1]="";classes[2]="";classes[3]="Petra WOD";classes[4]="Petra Interval";classes[5]="";}if(n===5&&i===0)classes[0]="Petra（選配）";
+ if(n===4){classes[1]="";classes[2]="";classes[3]="Petra WOD";classes[4]="Petra Interval";classes[5]="";}if(n>=5&&n<=16&&state.coach?.athleteDensity?.days?.[x.id]){classes.fill("");classes[3]="Petra WOD（替代）";classes[4]=[7,12,14,16].includes(n)?"":"Petra Interval";}
  return '<section class="dayDetail '+(today?"isToday":"")+'" id="coach-day-'+i+'" aria-label="'+esc(dt+" 星期"+names[i])+'"><div class="dayDate"><strong>'+esc(md(dt)+" 星期"+names[i])+'</strong>'+(today?'<span class="todayText">今天</span>':"")+(!actual&&classes[i]?'<span class="dateClass">'+esc(classes[i])+'</span>':"")+'</div>'+card('<div class="dayHeading"><div><h2>'+esc(q.title)+'</h2>'+(!actual&&q.focus?'<p class="sub">'+esc(q.focus)+'</p>':"")+'</div><div class="dayMeta"><span class="'+(actual&&actual.hasActual?"doneTag":"planTag")+'">'+status+'</span>'+(q.min!==null?'<b>'+esc(q.min)+' <small>min</small></b>':"")+'</div></div>'+q.html+originalPlan(n,i,actual),"trainingCard")+'</section>';
 }
 function focusSection(title,body,sub="",open=false){return '<section class="section focusSection"><details class="detailModule" '+(open?"open":"")+'><summary><div><h2>'+esc(title)+'</h2>'+(sub?'<p>'+esc(sub)+'</p>':"")+'</div><span class="moduleChevron" aria-hidden="true">⌄</span></summary><div class="moduleBody">'+body+'</div></details></section>'}
-function weekContext(n,x){const phase=n<3?"建立基準":[7,12,16].includes(n)?"減量與恢復":n===17?"比賽週":n>=13?"專項彩排":n>=8?"負重與跑站進階":"基礎力量與有氧耐力",i=Array.from({length:7},(_,i)=>date(x.start,i)).indexOf(state.today);return '<div class="weekContext"><div><small>'+esc(x.idx===null?"歷史訓練":phase)+'</small><p>'+esc(n===4?"Push、Petra WOD／Interval、出差休息、週末腿日；12/13週日為受控Hybrid。":n===5?"依週末恢復調整腿部強度，品質課與重負重保持間隔。":n===17?"連續兩天比賽，減量保留動作感。":"實績優先呈現，原訂課表仍可展開核對；依恢復調整強度。")+'</p></div>'+(i>=0?'<button class="btn todayJump" data-jump-day="'+i+'">今天 ↓</button>':'')+'</div>'}
+function weekContext(n,x){const phase=n<3?"建立基準":[7,12,16].includes(n)?"減量與恢復":n===17?"比賽週":n>=13?"專項彩排":n>=8?"負重與跑站進階":"基礎力量與有氧耐力",i=Array.from({length:7},(_,i)=>date(x.start,i)).indexOf(state.today);return '<div class="weekContext"><div><small>'+esc(x.idx===null?"歷史訓練":phase)+'</small><p>'+esc(n===4?"12/9–10已完成高負荷訓練；週末恢復優先。":n>=5&&n<=16&&state.coach?.athleteDensity?.days?.[x.id]?(state.coach.weeks[x.id].focus+"｜週三WOD替代週四，週六按恢復調整。"):n===17?"連續兩天比賽，減量保留動作感。":"實績優先呈現，原訂課表仍可展開核對；依恢復調整強度。")+'</p></div>'+(i>=0?'<button class="btn todayJump" data-jump-day="'+i+'">今天 ↓</button>':'')+'</div>'}
 function runInspector(p){const all=(p.running||[]).filter(z=>z[1]>0&&z[2]>0).slice().reverse(),z=all.find(z=>String(z[10])===state.inspectedRun)||all[0];if(!z)return card('<p>尚未同步跑步紀錄。</p>');
  const lap=(p.runLaps||[]).filter(x=>String(x[0])===String(z[10])&&x[2]>0&&(x[6]??x[3])>0).sort((a,b)=>a[1]-b[1]),full=lap.filter(x=>x[2]>=950&&x[2]<=1050),hr=(p.hrBins||[]).find(x=>String(x[0])===String(z[10])),bins=hr?.[2]||[],total=bins.reduce((s,x)=>s+(x||0),0),colors=["#9eaec0","#7393ae","#5b9a80","#a7af78","#c68b46","#b66057"],labels=["<98","98–117","118–136","137–156","157–175","≥176"],seg=x=>1000*(x[6]??x[3])/x[2],journal=p.journal?.[z[0].slice(0,10)];
  const select='<label for="inspectRun" class="fieldLabel">選擇活動</label><select id="inspectRun" class="activitySelect">'+all.map(x=>'<option value="'+esc(x[10])+'" '+(x[10]===z[10]?"selected":"")+'>'+esc(x[0]+" · "+valFmt(x[1],2)+" km · "+pace(x[2]/x[1])+"/km")+'</option>').join("")+'</select>';
@@ -643,7 +652,7 @@ function agendaFocus(n,x,p){
 
 function simpleCalendar(){
  const p=privateData(),x=selectedJournalWeek(p),n=x.idx===null?0:x.idx+1,days=Array.from({length:7},(_,i)=>simpleDay(n,x,i,p)).join("");
- return higPageTitle("訓練",x.start+" – "+md(x.end)+(x.idx!==null?" · "+x.id:" · 歷史紀錄"))+journalControls(p,x)+agendaFocus(n,x,p)+weekContext(n,x)+weeklyOverview(n,x,p)+'<div class="dailyStack">'+(days||'<div class="card"><p>這一週沒有可顯示的紀錄。</p></div>')+'</div>'+(n>=3&&n<=17?section("每週 WOD",weeklyWod(n),"自行決定是否練"):"");
+ return higPageTitle("訓練",x.start+" – "+md(x.end)+(x.idx!==null?" · "+x.id:" · 歷史紀錄"))+journalControls(p,x)+agendaFocus(n,x,p)+weekContext(n,x)+weeklyOverview(n,x,p)+'<div class="dailyStack">'+(days||'<div class="card"><p>這一週沒有可顯示的紀錄。</p></div>')+'</div>'+(n>=3&&n<=17?section("選手部訓練參考",weeklyWod(n),"已安排於主課，不另疊加"):"");
 }
 function publicRunning(){
  const p=state.performance?.weeks||[],m=state.latest?.metrics||{};
@@ -811,6 +820,6 @@ document.addEventListener("change",async e=>{const t=e.target;if(t.id==="inspect
 async function get(path){const r=await fetch(path+"?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw Error(path+" "+r.status);return r.json()}
 async function load(){const paths=["./data/coaching-v156.json","./data/season-ui.json","./data/latest-garmin.json","./data/performance.json"];const r=await Promise.allSettled(paths.map(get));state.coach=r[0].status==="fulfilled"?r[0].value:null;state.plan=r[1].status==="fulfilled"?r[1].value:null;state.latest=r[2].status==="fulfilled"?r[2].value:null;state.performance=r[3].status==="fulfilled"?r[3].value:null;if(!Array.isArray(state.plan)||state.plan.length!==17){app.innerHTML=card("<h2>訓練週期暫時無法讀取</h2><p>請重新整理或確認網路。</p>");return}if(!state.coach?.weeks){state.error.push("詳細處方暫時無法讀取，請重新整理");app.innerHTML=card("<h2>詳細處方暫時無法讀取</h2><p>不使用過期課表替代。請重新整理。</p>");return}if(!state.latest)state.error.push("Garmin 摘要暫時不可用");state.today=today();state.week=current();await restoreCoachDevice();if(state.plan[state.week]?.id==="W02"&&state.today===state.plan[state.week].end)state.week=Math.min(state.week+1,state.plan.length-1);$("#stamp").textContent="V1.0";state.tab=location.hash.startsWith("#unlock=")?"analysis":["week","running","analysis"].includes(location.hash.slice(1))?location.hash.slice(1):"week";history.replaceState(null,"","#"+state.tab);if(validDashboard(privateData()))render();await refreshCoachData();render()}
 document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible"&&state.plan&&Date.now()-(state.dataLast||0)>300000)refreshCoachData()});
-if("serviceWorker" in navigator)navigator.serviceWorker.register("./sw.js?v=131").catch(()=>{});load();
+if("serviceWorker" in navigator)navigator.serviceWorker.register("./sw.js?v=132").catch(()=>{});load();
 })();
 </script></body></html>
