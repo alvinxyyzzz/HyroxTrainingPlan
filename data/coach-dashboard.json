@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "through": "2026-12-13",
+  "through": "2026-12-16",
   "vo2": [
     [
       "2026-09-24",
@@ -387,20 +387,20 @@
     [
       "2026-12-13",
       [
-        47,
-        1
+        47.8,
+        4
       ],
       [
-        45,
-        1
+        43.2,
+        4
       ],
       [
-        74,
-        1
+        87,
+        4
       ],
       [
         7.8,
-        1
+        4
       ]
     ]
   ],
@@ -551,9 +551,9 @@
     ],
     [
       "2026-12-13",
-      189.2,
-      1,
-      1
+      456.6,
+      5,
+      5
     ]
   ],
   "recent": [
@@ -2038,6 +2038,58 @@
       0.2,
       189.201,
       "A0114"
+    ],
+    [
+      "2026-12-15 #01",
+      "cross_country_indoor_skiing",
+      5.2,
+      1,
+      null,
+      134,
+      162,
+      1,
+      0,
+      14.6531,
+      "A0115"
+    ],
+    [
+      "2026-12-15 #02",
+      "strength_training",
+      40,
+      null,
+      null,
+      113,
+      148,
+      1,
+      0.4,
+      20.0164,
+      "A0116"
+    ],
+    [
+      "2026-12-15 #03",
+      "hiit",
+      4.2,
+      0,
+      null,
+      154,
+      181,
+      1.3,
+      1.8,
+      43.9517,
+      "A0117"
+    ],
+    [
+      "2026-12-16 #01",
+      "hiit",
+      26.5,
+      0,
+      null,
+      171,
+      190,
+      3.6,
+      2,
+      188.8008,
+      "A0118"
     ]
   ],
   "running": [
@@ -6131,6 +6183,13 @@
       "3R",
       "Individual total rounds + reps · Wall Ball weight unconfirmed · reviewed",
       "reviewed"
+    ],
+    [
+      "2026-12-16",
+      "4 RFT · 700 m Run + 250 m Ski/Row + 25 Wall Ball · 28 min cap",
+      "4R · 26:30",
+      "Finish time + WB weight · WB weight and erg selection unconfirmed · reviewed",
+      "reviewed"
     ]
   ],
   "erg": [
@@ -6222,6 +6281,15 @@
       300.592,
       150.3,
       135,
+      "Garmin"
+    ],
+    [
+      "2026-12-15",
+      "SkiErg",
+      1000,
+      311.93,
+      156,
+      134,
       "Garmin"
     ]
   ],
@@ -7486,6 +7554,42 @@
       "2026-12-13",
       47,
       45,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "2026-12-14",
+      48,
+      43,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "2026-12-15",
+      48,
+      42,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "2026-12-16",
+      48,
+      43,
       null,
       null,
       null,
@@ -8972,6 +9076,139 @@
       null,
       null,
       "GARMIN_FIRST_CANDIDATE_PROVISIONAL"
+    ],
+    [
+      "A0116",
+      null,
+      null,
+      null,
+      "UNCLASSIFIED"
+    ],
+    [
+      "A0116",
+      null,
+      null,
+      null,
+      "UNCLASSIFIED"
+    ],
+    [
+      "A0116",
+      null,
+      null,
+      null,
+      "UNCLASSIFIED"
+    ],
+    [
+      "A0116",
+      null,
+      null,
+      null,
+      "UNCLASSIFIED"
+    ],
+    [
+      "A0116",
+      null,
+      null,
+      null,
+      "UNCLASSIFIED"
+    ],
+    [
+      "A0116",
+      null,
+      null,
+      null,
+      "UNCLASSIFIED"
+    ],
+    [
+      "A0116",
+      null,
+      null,
+      null,
+      "GARMIN_FIRST_CANDIDATE_PROVISIONAL"
+    ],
+    [
+      "A0116",
+      null,
+      null,
+      null,
+      "GARMIN_FIRST_CANDIDATE_PROVISIONAL"
+    ],
+    [
+      "A0116",
+      null,
+      null,
+      null,
+      "GARMIN_FIRST_CANDIDATE_PROVISIONAL"
+    ],
+    [
+      "A0116",
+      null,
+      null,
+      null,
+      "GARMIN_FIRST_CANDIDATE_PROVISIONAL"
+    ],
+    [
+      "A0116",
+      null,
+      null,
+      null,
+      "GARMIN_FIRST_CANDIDATE_PROVISIONAL"
+    ],
+    [
+      "A0116",
+      null,
+      null,
+      null,
+      "GARMIN_FIRST_CANDIDATE_PROVISIONAL"
+    ],
+    [
+      "A0116",
+      null,
+      null,
+      null,
+      "GARMIN_FIRST_CANDIDATE_PROVISIONAL"
+    ],
+    [
+      "A0116",
+      null,
+      null,
+      null,
+      "UNCLASSIFIED"
+    ],
+    [
+      "A0116",
+      null,
+      null,
+      null,
+      "UNCLASSIFIED"
+    ],
+    [
+      "A0116",
+      null,
+      null,
+      null,
+      "UNCLASSIFIED"
+    ],
+    [
+      "A0116",
+      null,
+      null,
+      null,
+      "UNCLASSIFIED"
+    ],
+    [
+      "A0116",
+      null,
+      null,
+      null,
+      "GARMIN_FIRST_CANDIDATE_PROVISIONAL"
+    ],
+    [
+      "A0116",
+      null,
+      null,
+      null,
+      "UNCLASSIFIED"
     ]
   ],
   "hrBins": [
@@ -10186,6 +10423,54 @@
         33,
         1
       ]
+    ],
+    [
+      "A0117",
+      5,
+      [
+        0,
+        1,
+        0,
+        0,
+        3,
+        1
+      ]
+    ],
+    [
+      "A0116",
+      41,
+      [
+        1,
+        26,
+        13,
+        1,
+        0,
+        0
+      ]
+    ],
+    [
+      "A0115",
+      6,
+      [
+        0,
+        2,
+        0,
+        3,
+        1,
+        0
+      ]
+    ],
+    [
+      "A0118",
+      27,
+      [
+        1,
+        1,
+        1,
+        1,
+        7,
+        16
+      ]
     ]
   ],
   "zoneConfig": [
@@ -10199,7 +10484,8 @@
     "2026-11-18": "A0073",
     "2026-11-24": "A0084",
     "2026-12-02": "A0095",
-    "2026-12-09": "A0110"
+    "2026-12-09": "A0110",
+    "2026-12-16": "A0118"
   },
   "journal": {
     "2026-11-28": {
@@ -10601,6 +10887,50 @@
         ]
       ],
       "comment": "本次平均心率159且有氧TE3.9，不直接歸為Easy。相比12/5配速較快，但路線、環境、停頓與主觀強度未知，不直接判定跑步經濟性進步。原始FIT分段elapsed合計與活動總時間不一致，整體配速採活動摘要。12/14腿日依恢復採控制組數及RIR3–4，必要時休息。"
+    },
+    "2026-12-15": {
+      "title": "腿訓＋Wall Ball 加練",
+      "items": [
+        [
+          "滑雪機",
+          "1,000 m · 5:12"
+        ],
+        [
+          "腿部重訓",
+          "40:00 · 平均／最高心率 113／148"
+        ],
+        [
+          "Wall Ball",
+          "25 顆 × 3 或 4 組 · 組間休 30 秒 · 共 75 或 100 顆"
+        ],
+        [
+          "腿訓後 HIIT",
+          "4:13 · 心率 154／181 · 負荷 44"
+        ]
+      ],
+      "comment": "短 HIIT 時間與加練吻合，沿用同一筆負荷。手錶無法確認實際組數與球重，下次可按圈記錄每組。"
+    },
+    "2026-12-16": {
+      "title": "Petra 4 RFT · 26:30 完賽",
+      "items": [
+        [
+          "每輪",
+          "跑 700 m → Ski／Row 250 m → Wall Ball 25 顆"
+        ],
+        [
+          "4 輪合計",
+          "跑 2.8 km · 器械 1 km · Wall Ball 100 顆"
+        ],
+        [
+          "限時 28:00",
+          "提前 1:30 · 平均每輪 6:37.5（含轉換）"
+        ],
+        [
+          "Garmin",
+          "平均／最高心率 171／190 · 有氧／無氧 TE 3.6／2.0 · 負荷 188.8"
+        ]
+      ],
+      "comment": "從第 7 分鐘到結束，每個分鐘區段的平均心率都在 170 以上。兩天累計 175 或 200 顆牆球，明天先看腿部恢復，若仍沉重就改輕鬆跑或休息。器械選擇、球重與逐輪分段未確認。"
     }
   },
   "latestLong": {
