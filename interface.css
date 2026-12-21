@@ -1,0 +1,50 @@
+/* HYROX adaptive interface: semantic colors and native platform type. */
+:root{--bg:#f3f5f3;--workspaceBg:#f3f5f3;--sidebarBg:#e9eee9;--card:#fff;--ink:#18241e;--muted:#505e56;--line:#d9e2da;--subsurface:#edf2ee;--green:#156340;--accent:#156340;--tint:#dcf0e3;--chrome:rgba(255,255,255,.96);--radius:19px;--chartBlue:#215b98}
+body{font-size:1rem;line-height:1.56}
+.pageTitle{margin:0 0 1rem}.pageTitle h1{font-size:clamp(2rem,4vw,2.625rem);font-weight:760;letter-spacing:-.035em}.pageTitle p{font-size:.95rem}
+.head,.shell{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
+.card,.weekbar,.weekContext,.agendaHero,.detailModule,.athHero,.chartGrid .card,.weekOverview,.chartCard,.athStat,.statCell{border:1px solid var(--line);border-radius:var(--radius);box-shadow:none}
+.sectionhead{margin-left:0;margin-right:0}.sectionhead h2,.detailModule>summary h2{font-size:1.25rem}
+.coachIntro{display:grid;gap:.75rem;margin-bottom:1rem}
+.coachIntro .pageTitle{margin:0}
+.syncStatus.syncCompact{margin:0;justify-self:start;max-width:100%;background:var(--subsurface);color:var(--muted);padding:3px 5px 3px 12px;border-radius:13px;border:0;gap:8px;flex-wrap:wrap}
+.syncCompact [role=status],.syncCompact [role=status] p{font-size:.78rem}
+.syncCompact .btn{min-height:44px;min-width:44px;padding:5px 9px;font-size:.78rem}
+.weekbar{margin:0 0 12px;display:grid;grid-template-columns:44px minmax(0,1fr) 44px auto}
+.weekbar select{width:100%;max-width:100%;font-size:.9rem;text-overflow:ellipsis}
+.weekbar .btn{white-space:normal;line-height:1.25}
+.agendaHero{background:var(--card);color:var(--ink);padding:clamp(14px,2.3vw,24px);display:grid;gap:.75rem}
+.agendaHero>small{font-weight:730;color:var(--accent);letter-spacing:.055em}
+.agendaHero>h2{font-size:clamp(1.375rem,3vw,1.875rem);line-height:1.2;overflow-wrap:anywhere}
+.agendaHero>p{font-size:.95rem;color:var(--muted)}
+.agendaHero>.btn{min-height:44px;justify-self:start;padding:.55em .95em;border-radius:12px}
+.agendaDays{display:grid;grid-template-columns:repeat(7,minmax(44px,1fr));gap:3px;margin:0;min-width:0;padding:6px 0 3px;overflow-x:auto;border-top:1px solid var(--line)}
+.agendaDays button{min-width:0;min-height:66px;padding:5px 0;border:1px solid transparent;border-radius:11px;background:transparent;color:var(--ink);font-variant-numeric:tabular-nums;font-size:.8rem}
+.agendaDays button b{font-size:1.05rem}.agendaDays .dayDot{color:var(--muted);font-size:.72rem}
+.agendaDays button[aria-current=date]{background:var(--tint);color:var(--accent);border-color:var(--accent)}
+.agendaDays button[aria-current=date] .dayDot{color:var(--accent)}
+.agendaDays button:disabled{opacity:.65}.agendaDays button:not(:disabled):hover{background:var(--subsurface)}
+.weekContext{background:var(--card);margin:0 0 14px;border-left:3px solid var(--accent);padding:12px 15px}
+.trainingBoard{display:grid;gap:14px}.trainingBoard>*{min-width:0}.weekAside .section{margin-top:0}.weekAside .weekOverview{margin-bottom:0}
+.dailyStack{gap:16px}.dayDetail{scroll-margin-block:1rem}.dayDetail:focus{outline:2px solid var(--chartBlue);outline-offset:4px;border-radius:12px}
+.dayDate{margin:0 0 7px}.dayDetail .trainingCard{padding:16px}.dayDetail.isToday .trainingCard{border-color:var(--accent)}
+.dayHeading h2{font-size:1.15rem;line-height:1.35}.dayHeading,.dayHeading>div{min-width:0}.dayMeta{flex-wrap:wrap}
+.dayDetail .moveRow,.dayDetail .exercise,.historyItem{line-height:1.48}
+.chartValues>summary,.originalPlan>summary,.detailModule>summary{min-height:44px}
+.chartValues>summary,.originalPlan>summary{padding-block:10px}
+.athStats,.metricGrid{gap:10px}.athStat strong,.statCell strong{font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.athHero,.runVerdict{background:var(--tint);color:var(--ink);border:1px solid var(--line)}
+.tabs button[aria-current=page]{background:var(--tint);color:var(--accent);font-weight:730}
+@media(max-width:1023px){.tabs{box-shadow:none}.tabs button{min-height:52px}.dailyStack{grid-template-columns:minmax(0,1fr)}}
+@media(min-width:1024px){:root{--sidebarWidth:232px}.tabs{width:208px}.shell{padding:26px clamp(24px,4vw,52px) 64px}.coachIntro{grid-template-columns:minmax(0,1fr) auto;align-items:start}.syncCompact{justify-self:end}.trainingBoard{grid-template-columns:minmax(0,1.8fr) minmax(250px,1fr);gap:22px;align-items:start;grid-template-areas:'days summary'}.dailyStack{grid-area:days;grid-template-columns:minmax(0,1fr)}.weekAside{grid-area:summary;position:sticky;top:16px}.dayDetail .trainingCard{padding:20px}}
+@media(prefers-color-scheme:dark){:root{--bg:#111713;--workspaceBg:#111713;--sidebarBg:#17211b;--card:#1c2821;--ink:#ecf3ee;--muted:#b6c9bf;--line:#384b40;--subsurface:#233129;--green:#8ce1b0;--accent:#8ce1b0;--tint:#244235;--chrome:rgba(28,40,33,.96);--chartBlue:#98c7ff}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tabs button,.agendaDays button{transition:none}}
+@media(forced-colors:active){.tabs button[aria-current=page],.agendaDays button[aria-current=date]{outline:2px solid Highlight;outline-offset:-2px}}
+
+.agendaHero>h2,.agendaHero>p{margin:0}.agendaHero{gap:.55rem}
+.syncStatus.syncCompact{display:grid;grid-template-columns:minmax(0,1fr) auto;justify-self:stretch}
+.dayDetail .moveRow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:baseline;gap:10px}
+.dayDetail .moveDose{max-width:none;width:auto;min-width:0;justify-self:end;text-align:end;overflow-wrap:anywhere}
+.dayDetail .moveName{min-width:0;overflow-wrap:anywhere}
+@media(min-width:1024px){.syncStatus.syncCompact{justify-self:end}.dayDetail{display:block;grid-template-columns:none}.dayDate{margin-bottom:7px}}
+@media(max-width:599px){.agendaHero>small{font-size:.72rem}.agendaHero>p{font-size:.875rem}.syncCompact [role=status] p + p{margin-top:2px}}
