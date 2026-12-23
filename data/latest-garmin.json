@@ -1,12 +1,12 @@
 {
-  "version": "2026-12-04-v1.0",
-  "dataThrough": "2026-12-07",
-  "lastSync": "2026-12-08T13:40:40+00:00",
-  "latestReview": "2026-12-06",
+  "version": "2026-12-23-release-138",
+  "dataThrough": "2026-12-21",
+  "lastSync": "2026-12-23T02:55:03+00:00",
+  "latestReview": "2026-12-23",
   "metrics": {
-    "activities": 108,
-    "runs": 46,
-    "totalKm": 200.6712
+    "activities": 122,
+    "runs": 52,
+    "totalKm": 239.7822
   },
   "weeklyKm": [
     {
@@ -55,15 +55,23 @@
     },
     {
       "w": "12/06",
-      "km": 5.3214
+      "km": 25.0947
+    },
+    {
+      "w": "12/13",
+      "km": 19.3377
+    },
+    {
+      "w": "12/20",
+      "km": 0
     }
   ],
   "historicalRefresh": {
-    "fetched": 108,
+    "fetched": 122,
     "new": 0,
     "revised": 0,
-    "warnings": 23,
+    "warnings": 29,
     "connectCorrectedSetsComplete": false
   },
-  "source": "Public aggregates only; private snapshot includes detailed personal metrics."
+  "source": "Garmin Personal API to Google Drive, public date-level dashboard snapshot."
 }

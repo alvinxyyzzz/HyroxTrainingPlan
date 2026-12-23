@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "dataThrough": "2026-12-07",
+  "dataThrough": "2026-12-21",
   "firstActivityDate": "2026-09-24",
   "weeks": [
     {
@@ -10,7 +10,7 @@
       "runs": 2,
       "count": 2,
       "seconds": {
-        "run": 5712,
+        "run": 5713,
         "strength": 0,
         "hybrid": 0,
         "erg": 0,
@@ -35,11 +35,11 @@
       "runs": 3,
       "count": 4,
       "seconds": {
-        "run": 3546,
+        "run": 3547,
         "strength": 0,
         "hybrid": 0,
         "erg": 0,
-        "bike": 4044,
+        "bike": 4045,
         "mobility": 0,
         "other": 0
       },
@@ -110,11 +110,11 @@
       "runs": 3,
       "count": 16,
       "seconds": {
-        "run": 4602,
-        "strength": 2454,
-        "hybrid": 4680,
+        "run": 4598,
+        "strength": 2463,
+        "hybrid": 4677,
         "erg": 0,
-        "bike": 2064,
+        "bike": 2063,
         "mobility": 0,
         "other": 0
       },
@@ -135,12 +135,12 @@
       "runs": 7,
       "count": 12,
       "seconds": {
-        "run": 8862,
+        "run": 8864,
         "strength": 0,
-        "hybrid": 1008,
-        "erg": 378,
-        "bike": 1284,
-        "mobility": 1584,
+        "hybrid": 1009,
+        "erg": 381,
+        "bike": 1285,
+        "mobility": 1580,
         "other": 0
       },
       "counts": {
@@ -160,12 +160,12 @@
       "runs": 5,
       "count": 13,
       "seconds": {
-        "run": 7638,
-        "strength": 882,
-        "hybrid": 1914,
-        "erg": 678,
+        "run": 7641,
+        "strength": 879,
+        "hybrid": 1913,
+        "erg": 680,
         "bike": 486,
-        "mobility": 2088,
+        "mobility": 2090,
         "other": 0
       },
       "counts": {
@@ -185,10 +185,10 @@
       "runs": 7,
       "count": 13,
       "seconds": {
-        "run": 9552,
+        "run": 9553,
         "strength": 3270,
-        "hybrid": 1836,
-        "erg": 660,
+        "hybrid": 1835,
+        "erg": 662,
         "bike": 0,
         "mobility": 0,
         "other": 0
@@ -210,12 +210,12 @@
       "runs": 4,
       "count": 11,
       "seconds": {
-        "run": 8946,
-        "strength": 2400,
-        "hybrid": 3552,
-        "erg": 642,
+        "run": 8944,
+        "strength": 2401,
+        "hybrid": 3553,
+        "erg": 644,
         "bike": 1152,
-        "mobility": 624,
+        "mobility": 626,
         "other": 0
       },
       "counts": {
@@ -235,10 +235,10 @@
       "runs": 4,
       "count": 11,
       "seconds": {
-        "run": 6816,
-        "strength": 1248,
-        "hybrid": 3006,
-        "erg": 630,
+        "run": 6813,
+        "strength": 1245,
+        "hybrid": 3003,
+        "erg": 631,
         "bike": 1044,
         "mobility": 0,
         "other": 0
@@ -261,9 +261,9 @@
       "count": 15,
       "seconds": {
         "run": 8610,
-        "strength": 6294,
-        "hybrid": 2736,
-        "erg": 972,
+        "strength": 6296,
+        "hybrid": 2744,
+        "erg": 967,
         "bike": 0,
         "mobility": 0,
         "other": 0
@@ -280,23 +280,73 @@
     },
     {
       "week": "2026-12-06",
-      "km": 5.3214,
-      "runSec": 2111,
-      "runs": 1,
-      "count": 5,
+      "km": 25.0947,
+      "runSec": 8932,
+      "runs": 4,
+      "count": 10,
       "seconds": {
-        "run": 2112,
-        "strength": 2046,
-        "hybrid": 624,
-        "erg": 300,
+        "run": 8932,
+        "strength": 4263,
+        "hybrid": 2412,
+        "erg": 301,
         "bike": 0,
         "mobility": 0,
         "other": 0
       },
       "counts": {
-        "run": 1,
-        "strength": 2,
-        "hybrid": 1,
+        "run": 4,
+        "strength": 3,
+        "hybrid": 2,
+        "erg": 1,
+        "bike": 0,
+        "mobility": 0,
+        "other": 0
+      }
+    },
+    {
+      "week": "2026-12-13",
+      "km": 19.3377,
+      "runSec": 6697,
+      "runs": 3,
+      "count": 7,
+      "seconds": {
+        "run": 6697,
+        "strength": 2400,
+        "hybrid": 1843,
+        "erg": 312,
+        "bike": 0,
+        "mobility": 0,
+        "other": 0
+      },
+      "counts": {
+        "run": 3,
+        "strength": 1,
+        "hybrid": 2,
+        "erg": 1,
+        "bike": 0,
+        "mobility": 0,
+        "other": 0
+      }
+    },
+    {
+      "week": "2026-12-20",
+      "km": 0,
+      "runSec": 0,
+      "runs": 0,
+      "count": 2,
+      "seconds": {
+        "run": 0,
+        "strength": 2893,
+        "hybrid": 0,
+        "erg": 443,
+        "bike": 0,
+        "mobility": 0,
+        "other": 0
+      },
+      "counts": {
+        "run": 0,
+        "strength": 1,
+        "hybrid": 0,
         "erg": 1,
         "bike": 0,
         "mobility": 0,
@@ -304,5 +354,5 @@
       }
     }
   ],
-  "method": "Unique Garmin activity IDs; Sunday-start local dates; duration_s, GPS running only; HIIT is a recorded activity type, not verified station attendance; weekly aggregates only. First and last week may have incomplete coverage."
+  "method": "Weekly grouping (Sunday through Saturday, Asia/Taipei) from Garmin Personal API activity summaries; only running distance counted as run kilometres. Duration in seconds, rounded per weekly category. No activity times or raw identifiers."
 }

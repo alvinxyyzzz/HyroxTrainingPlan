@@ -1,3 +1,7 @@
+# Release 138 — Public HYROX LAB
+
+The public dashboard is the default and displays the latest synced date-level training and recovery records without any unlock or file import. Garmin API → original Google Drive training database → public dashboard projection. Publish numeric athletic metrics and curated analysis, not raw source IDs, coordinates, account information, or third-party names. Keep the original private Garmin synchronization repository and Google Drive source intact. The older encrypted-public-snapshot workflow is no longer required by this app; older release notes below are historical.
+
 # 2026-11-24 · HYROX PERFORMANCE LAB v1.6.0 (PWA v41)
 
 - Mobile-first five-tab UI: seven-day board, today-only focus, running, station/strength module library, season roadmap and aggregate data review. Training loads in the private Sheet remain private.
