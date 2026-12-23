@@ -286,3 +286,5 @@ a:focus-visible,button:focus-visible,summary:focus-visible,select:focus-visible,
 .runVerdict .runNote>summary{min-height:44px;padding:8px 0;font-size:.83rem;color:var(--accent)}
 .runVerdict .runNote p{margin-top:0}
 @media(max-width:599px){.athPage .dataTools>summary{padding:7px 8px;font-size:.75rem}}
+
+.privateAccess{font-size:.8rem;line-height:1.5;color:var(--muted);padding:6px 2px 12px;margin:0}.privateAccess strong{display:block;color:var(--ink);font-weight:650}.privateAccess a{overflow-wrap:anywhere}.privateAccess button.btn{display:block;margin-top:8px;width:100%;font-size:.8rem;min-height:44px}
