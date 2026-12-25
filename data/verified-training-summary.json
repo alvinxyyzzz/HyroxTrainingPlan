@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "asOfDate": "2026-12-25",
+  "timezone": "Asia/Taipei",
+  "freshness": {
+    "source": "Garmin Personal API → Google Drive authorized ingestion; readback checked",
+    "activityThrough": "2026-12-25",
+    "recoveryThrough": "2026-12-24",
+    "latestSuccessfulLogUTC": "2026-12-25T06:19:14+00:00",
+    "latestSuccessfulLogWindow": [
+      "2026-12-22",
+      "2026-12-26"
+    ],
+    "latestFetched": 3,
+    "newActivities": 0,
+    "newLaps": 0,
+    "revisedActivities": 0,
+    "latestLogStatus": "ok",
+    "historicalRefreshUTC": "2026-12-25T03:39:46+00:00",
+    "historicalRefreshStatus": "ok_with_warnings",
+    "historicalWarningCount": 33,
+    "petraThrough": "2026-12-23",
+    "petraRegistry": {
+      "total": 43,
+      "analyzed": 43,
+      "unmatched": 0,
+      "changed": 0
+    }
+  },
+  "activitySummary": {
+    "since": "2026-09-24",
+    "activityFiles": 125,
+    "runningFiles": 53,
+    "dedicatedRunningKm": 248.2793
+  },
+  "windows": [
+    {
+      "start": "2026-12-12",
+      "end": "2026-12-18",
+      "files": 8,
+      "activeDates": 5,
+      "elapsedMin": 224.51,
+      "runCount": 3,
+      "runKm": 19.34
+    },
+    {
+      "start": "2026-12-19",
+      "end": "2026-12-25",
+      "files": 5,
+      "activeDates": 4,
+      "elapsedMin": 162.42,
+      "structuredWorkoutElapsedMin": 135,
+      "runCount": 1,
+      "runKm": 8.4971,
+      "walkingCount": 1,
+      "walkKm": 1.687
+    },
+    {
+      "start": "2026-12-12",
+      "end": "2026-12-25",
+      "files": 13,
+      "activeDates": 9,
+      "elapsedMin": 386.93,
+      "runCount": 4,
+      "runKm": 27.83
+    },
+    {
+      "start": "2026-11-28",
+      "end": "2026-12-25",
+      "files": 39,
+      "activeDates": 21,
+      "elapsedMin": 981.53,
+      "runCount": 13,
+      "runKm": 79.98
+    }
+  ],
+  "recoveryCoverage": {
+    "last7days": 7,
+    "datesWithRecords": 6,
+    "sleepValid": 3,
+    "overnightHrvValid": 3,
+    "action": "Avoid treating missing readings as zero, avoid using coverage as diagnosis.",
+    "noNewRecovery25": true
+  },
+  "wod": {
+    "date": "2026-12-23",
+    "name": "Christmas Tree",
+    "mode": "AMRAP",
+    "capSec": 1500,
+    "source": "Previously reviewed board plus user report",
+    "score": "1R+71",
+    "nominalRunIntervals": 7,
+    "nominalRunMeters": 2450,
+    "dbSnatchReps": 60,
+    "wallBallReps": 60,
+    "burpees": 30,
+    "loadsConfirmed": false,
+    "estimatedFromStoppingPoint": true,
+    "rawStageSplitsAvailable": false,
+    "scoreCaveat": "Do not reconstruct score from nominal repetitions; source board reports per-tree scoring as recorded.",
+    "aggregationCaveat": "Nominal run distance separate from Garmin running-only totals."
+  },
+  "interval": {
+    "date": "2026-12-24",
+    "source": "User-reported completed sets matched to Garmin laps in Drive",
+    "recordedDistanceKm": 8.4971,
+    "elapsedSec": 3252.7959,
+    "movingSec": 2847.593,
+    "shortNominalM": 400,
+    "shortRepSec": [
+      105.117,
+      100.31,
+      94.536,
+      100.743
+    ],
+    "shortGpsMeters": [
+      392.03,
+      389.44,
+      387.92,
+      393.97
+    ],
+    "longNominalM": 2000,
+    "longRepSec": [
+      562.908,
+      582.836,
+      596.566
+    ],
+    "longGpsMeters": [
+      1951.85,
+      1950.83,
+      1948.43
+    ],
+    "nominalLongPaceSecPerKm": [
+      281.454,
+      291.418,
+      298.283
+    ],
+    "gpsLongPaceSecPerKm": [
+      288.3972,
+      298.7631,
+      306.1778
+    ],
+    "longFirstToLastTimeChangePct": 5.98,
+    "cooldownMeters": 781.2,
+    "cooldownSec": 297.249,
+    "caveat": "Nominal workout distances are reported prescription/completion, not GPS recorded distances. Slowing on this session alone is not evidence of fitness decline."
+  },
+  "notes": [
+    "12/25 is partial local day, so 7/14/28-day windows are snapshots, not completed weekly comparisons.",
+    "Elapsed includes interval recoveries and some non-moving time. Do not compare elapsed pace against moving pace.",
+    "One Garmin activity may be one segment of a workout; activity files ≠ full training sessions.",
+    "No fresh API request was made: existing successful sync log verified; no duplicated Drive rows or photos.",
+    "No new personal health values, private Drive links or activity IDs, raw routes or photos in public artifact."
+  ]
+}

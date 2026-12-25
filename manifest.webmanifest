@@ -1,14 +1,14 @@
 {
   "id": "./",
-  "name": "HYROX LAB · Alvin",
+  "name": "HYROX LAB · Race Prep",
   "short_name": "HYROX LAB",
   "lang": "zh-Hant",
-  "start_url": "./?app=v1.0#week",
+  "start_url": "./#week",
   "scope": "./",
   "display": "standalone",
-  "description": "HYROX LAB V1.0 · 彈性力量、站點混合訓練與 Garmin 趨勢",
-  "background_color": "#f5f7fa",
-  "theme_color": "#f5f7fa",
+  "description": "HYROX LAB · Race Prep 2027｜週期課表、Garmin 實績與專項表現",
+  "background_color": "#101510",
+  "theme_color": "#101510",
   "icons": [
     {
       "src": "./icon-192-v9.png",

@@ -1,0 +1,27 @@
+name: HYROX LAB Quality
+on:
+  push:
+    branches: ['main', 'hyrox-release-157']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Validate plan, evidence and scripts
+        run: |
+          node --check coach-core.js
+          node --check coach-app.js
+          node --check lab.js
+          node --check sw.js
+          node qa_core.cjs
+      - name: Real Chrome desktop and smartphone acceptance
+        env:
+          CHROMIUM_PATH: /usr/bin/google-chrome
+        run: |
+          npm install --prefix "$RUNNER_TEMP/hyrox-browser" --ignore-scripts --no-audit --no-fund --no-package-lock playwright-core@1.56.1
+          NODE_PATH="$RUNNER_TEMP/hyrox-browser/node_modules" node qa_browser.cjs
