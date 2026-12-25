@@ -83,6 +83,14 @@ async function testView(name,opts,large=false){
   await page.locator('#week-select').selectOption(choices.at(-1));assert(await page.locator('[data-week="1"]').isDisabled());
   const races=['2027-03-12','2027-03-13'];
   for(const d of races){await pickDay(page,d);assert.match(await read(page,'.planned-card'),/HYROX/);assert.match(await read(page,'.planned-card'),d===races[0]?/Mixed Doubles/:/Men Open/);await checkWidth(page,name+' race day');}
+  // Release 158: fixed classes are displayed as classes, not independent gym workouts.
+  await pickDay(page,'2026-12-26');const sat=await read(page,'.planned-card');assert.match(sat,/Pull|背/i);assert.match(sat,/EMOM/i);assert.match(sat,/Row(?:Erg)?|划船/i);assert.match(sat,/Sled|雪橇/i);await checkWidth(page,name+' Saturday Pull EMOM');
+  for(const [d,kind] of [['2026-12-30',/WOD/i],['2026-12-31',/間歇|Interval|Threshold/i],['2027-01-06',/WOD/i],['2027-01-07',/間歇|Interval|Threshold/i]]){
+   await pickDay(page,d);const card=await read(page,'.planned-card');assert.match(await page.locator('.planned-card').getAttribute('data-venue'),/^Petra/i);assert.match(card,kind);assert.match(card,/RPE|強度/i);assert.match(card,/降階|縮量|低強度|取消|恢復|休息|Easy|減量/i);assert.match(card,/不上World Gym/);await checkWidth(page,name+' Petra fixed class');
+  }
+  for(const d of ['2027-03-03','2027-03-04']){await pickDay(page,d);const card=await read(page,'.planned-card');assert.match(await page.locator('.planned-card').getAttribute('data-venue'),/^Petra/i);assert.match(card,d.endsWith('03')?/RPE 3–5/:/RPE 2–4/);assert.match(card,/低強度|縮量/);assert.match(card,/不上World Gym/);}for(const d of ['2027-03-10','2027-03-11']){await pickDay(page,d);assert.match(await read(page,'.planned-card'),/不參加Petra/);assert.doesNotMatch(await page.locator('.planned-card').getAttribute('data-venue'),/^Petra/i);}
+  // Long-run target is visible as a future prescription, not an achieved distance.
+  await pickDay(page,'2027-01-03');const long=await read(page,'.planned-card');assert.match(long,/Long|長跑|長距離/i);assert.match(long,/(?:≥|至少)?\s*(?:1[0-9]|2[0-9])(?:\.\d+)?\s*(?:km|公里)/i);assert.match(long,/RPE|配速|交談/i);assert.match(await read(page,'.actual-card'),/尚無活動紀錄|尚未同步/);assert.equal(await page.locator('.actual-card .activity').count(),0);
   // WOD and interval facts must remain reachable; actual and plan cards distinct.
   await pickDay(page,'2026-12-23');assert.match(await read(page,'.actual-card'),/AMRAP 25/);assert.match(await read(page,'.actual-card'),/71/);
   await pickDay(page,'2026-12-24');assert.match(await read(page,'.actual-card'),/4×400m.*3×2km/);
@@ -132,6 +140,15 @@ async function deltaAndRetry(){
   page.once('dialog',d=>d.dismiss());await page.locator('[data-clear-local]').click();assert.notEqual(await page.evaluate(k=>localStorage.getItem(k),key),null);
   page.once('dialog',d=>d.accept());await page.locator('[data-clear-local]').click();assert.equal(await page.evaluate(k=>localStorage.getItem(k),key),null);
   assert.equal(await page.locator('[data-clear-local]').count(),0);
+  // A valid synthetic hard class on Wednesday should make the actual Thursday class lower intensity.
+  const hardDate='2026-12-30',hardRow={id:'99000000000002',date:hardDate,type:'hiit',seconds:1500,aerobic:4.1,anaerobic:2.7};
+  await file({schema:'hyrox-local-activity-1',from:hardDate,through:hardDate,activities:[hardRow]});
+  await page.waitForFunction(()=>document.querySelector('#import-status')?.textContent.includes('未上傳任何資料'));
+  await page.clock.setFixedTime(new Date('2026-12-31T12:00:00+08:00'));await page.reload();await ready(page);
+  await page.locator('nav [data-tab="week"]').click();await page.locator('[data-today]').click();
+  const scaled=await read(page,'.planned-card');assert.match(await page.locator('.planned-card').getAttribute('data-venue'),/^Petra/i);assert.match(scaled,/今日降階/);assert.match(scaled,/RPE 2–3/);assert.match(scaled,/不.*World Gym|不.*補課/i);
+  await page.locator('#data-open').click();await visible(page,'#data-dialog[open]');page.once('dialog',d=>d.accept());await page.locator('[data-clear-local]').click();assert.equal(await page.evaluate(k=>localStorage.getItem(k),key),null);
+  await page.clock.setFixedTime(new Date(snapshot.through+'T12:00:00+08:00'));
   // Explicit refresh failure must preserve earlier date & state; retry succeeds.
   await page.route('**/data/coach-dashboard.json?fresh=*',r=>r.abort('failed'));
   await page.locator('[data-refresh]').click();await page.waitForFunction(()=>document.querySelector('#data-dialog-body .data-message')?.textContent.includes('保留既有快照'));
