@@ -36,7 +36,7 @@ async function ready(page){
  await page.waitForFunction(ds=>ds.some(d=>document.querySelector('#source-status')?.title?.includes(d))&&!document.querySelector('.loading'),[snapshot.through,C.day(snapshot.through,1)]);
 }
 async function checkWidth(page,label){
- const v=await page.evaluate(()=>({inner:innerWidth,scroll:document.documentElement.scrollWidth,body:document.body.scrollWidth,broken:[...document.querySelectorAll('#app h1,#app h2,#app p,#app .metric,#app .panel')].filter(el=>el.getBoundingClientRect().width>innerWidth+1).length}));
+ const v=await page.evaluate(()=>({inner:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth,body:document.body.scrollWidth,broken:[...document.querySelectorAll('#app h1,#app h2,#app p,#app .metric,#app .panel')].filter(el=>el.getBoundingClientRect().width>innerWidth+1).length}));
  assert(v.scroll<=v.inner+1&&v.body<=v.inner+1&&!v.broken,label+' horizontal document overflow '+JSON.stringify(v));
  const body=await page.locator('#app').innerText();
  assert(!/\b(?:NaN|undefined|Infinity|null)\b/.test(body),label+' invalid UI value');
@@ -108,8 +108,8 @@ async function testView(name,opts,large=false){
   await page.locator('[data-theme-choice="system"]').click();assert.equal(await page.locator('html').getAttribute('data-theme'),'system');await page.locator('[data-theme-choice="dark"]').click();assert.equal(await page.locator('html').getAttribute('data-theme'),'dark');
   // No actual Garmin request: local re-read only.
   await page.locator('[data-refresh]').click();await page.locator('[data-refresh]:not([disabled])').waitFor();assert.match(await read(page,'#data-dialog-body'),new RegExp(snapshot.through));
-  await page.keyboard.press('Escape');await page.locator('#data-dialog[open]').waitFor({state:'hidden'});assert.equal(await page.locator('#data-open').getAttribute('aria-expanded'),'false');
-  await page.locator('#data-open').click();await visible(page,'#data-dialog[open]');await page.locator('[data-close]').click();assert.equal(await page.locator('#data-open').getAttribute('aria-expanded'),'false');
+  await page.keyboard.press('Escape');await page.locator('#data-dialog[open]').waitFor({state:'hidden'});await page.waitForFunction(()=>document.querySelector('#data-open')?.getAttribute('aria-expanded')==='false');
+  await page.locator('#data-open').click();await visible(page,'#data-dialog[open]');await page.locator('[data-close]').click();await page.waitForFunction(()=>document.querySelector('#data-open')?.getAttribute('aria-expanded')==='false');
   // Verify theme persists and legacy hashes resolve; success depends on canonical URL.
   await page.reload();await ready(page);assert.equal(await page.locator('html').getAttribute('data-theme'),'dark');
   await page.goto(url+'?entry=138#unlock');await ready(page);assert.equal(new URL(page.url()).hash,'#analysis');assert.equal(new URL(page.url()).search,'');
@@ -121,7 +121,7 @@ async function deltaAndRetry(){
  try{
   await page.goto(url);await ready(page);await page.locator('#data-open').click();await visible(page,'#data-dialog[open]');
   const key='hyrox_device_activity_delta_v1',next=C.day(snapshot.through,1),row={id:'99000000000001',date:next,type:'walking',seconds:120,km:.1},doc={schema:'hyrox-local-activity-1',from:next,through:next,activities:[row]};
-  async function file(v){await page.locator('#local-file').setInputFiles({name:'synthetic.json',mimeType:'application/json',buffer:Buffer.from(typeof v==='string'?v:JSON.stringify(v))});}
+  async function file(v){await page.evaluate(()=>{window.__qaImportDone=false;new MutationObserver((_,obs)=>{window.__qaImportDone=true;obs.disconnect()}).observe(document.querySelector('#import-status'),{childList:true,characterData:true,subtree:true});new MutationObserver((_,obs)=>{if(!document.contains(window.__qaImportNode)){window.__qaImportDone=true;obs.disconnect()}}).observe(document.querySelector('#data-dialog-body'),{childList:true});window.__qaImportNode=document.querySelector('#import-status');});await page.locator('#local-file').setInputFiles({name:'synthetic.json',mimeType:'application/json',buffer:Buffer.from(typeof v==='string'?v:JSON.stringify(v))});await page.waitForFunction(()=>window.__qaImportDone);}
   async function reject(v){await file(v);await page.waitForFunction(()=>document.querySelector('#import-status')?.textContent.startsWith('未匯入'));assert.equal(await page.evaluate(k=>localStorage.getItem(k),key),null);}
   await reject('{');await reject({...doc,schema:'bad'});await reject({...doc,activities:[row,row]});await reject({...doc,from:snapshot.through,through:snapshot.through,activities:[{...row,date:snapshot.through}]});
   await file(doc);await page.waitForFunction(()=>document.querySelector('#import-status')?.textContent.includes('未上傳任何資料'));
@@ -149,7 +149,7 @@ async function offline(){
   await nav(page,'running','跑步');await nav(page,'analysis','綜合表現');
   await ctx.setOffline(true);await page.reload({waitUntil:'domcontentloaded'});await ready(page);await visible(page,'#activity-filter');
   await nav(page,'week','訓練');await visible(page,'.planned-card');await nav(page,'running','跑步');await visible(page,'#run-select');
-  await nav(page,'analysis','綜合表現');await visible(page,'#activity-filter');assert.equal(await page.evaluate(()=>navigator.onLine),false);await checkWidth(page,'cached offline');
+  await nav(page,'analysis','綜合表現');await visible(page,'#activity-filter');assert.equal(await page.evaluate(()=>navigator.onLine),false);assert.match(await read(page,'#source-status'),/離線/);await checkWidth(page,'cached offline');
   check();console.log('PASS service worker offline reload and all three tabs');
  }finally{await ctx.close()}
 }
@@ -157,9 +157,10 @@ async function offline(){
  await new Promise((resolve,reject)=>{server.once('error',reject);server.listen(0,'127.0.0.1',resolve)});origin='http://127.0.0.1:'+server.address().port;url=origin+prefix;
  try{
   browser=await chromium.launch({headless:true,...(process.env.CHROMIUM_PATH?{executablePath:process.env.CHROMIUM_PATH}:{}),args:['--no-sandbox']});
-  for(const width of [320,390,430])await testView('mobile '+width,{viewport:{width,height:844},isMobile:true,hasTouch:true});
-  await testView('desktop 1366',{viewport:{width:1366,height:900},reducedMotion:'no-preference'});
-  await testView('mobile 390 large text+light/reduced motion',{viewport:{width:390,height:844},isMobile:true,hasTouch:true,colorScheme:'light'},true);
-  await deltaAndRetry();await offline();console.log('ALL BROWSER ACCEPTANCE TESTS PASS');
+  const failures=[];const run=async(name,task)=>{try{await task()}catch(e){failures.push(name);console.error('FAIL '+name, e)}};
+  for(const width of [320,390,430])await run('mobile '+width,()=>testView('mobile '+width,{viewport:{width,height:844},isMobile:true,hasTouch:true}));
+  await run('desktop 1366',()=>testView('desktop 1366',{viewport:{width:1366,height:900},reducedMotion:'no-preference'}));
+  await run('mobile large text',()=>testView('mobile 390 large text+light/reduced motion',{viewport:{width:390,height:844},isMobile:true,hasTouch:true,colorScheme:'light'},true));
+  await run('import and retry',deltaAndRetry);await run('offline',offline);assert.deepEqual(failures,[],'browser scenario failures');console.log('ALL BROWSER ACCEPTANCE TESTS PASS');
  }finally{if(browser)await browser.close();await new Promise(r=>server.close(r))}
 })().catch(e=>{console.error(e);process.exitCode=1});

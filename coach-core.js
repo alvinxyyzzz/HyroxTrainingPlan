@@ -26,7 +26,7 @@ function activityStats(rows){
 }
 function facts(p,range=14){const end=p.through, cur=day(end,-6),prev=day(end,-13),recent=p.recent||[],last=recent.filter(z=>between(z,cur,end)),before=recent.filter(z=>between(z,prev,day(cur,-1)));return {now:activityStats(last),prior:activityStats(before),series:Array.from({length:range},(_,i)=>{const d=day(end,1-range+i);return {date:d,...activityStats(recent.filter(z=>dkey(z[0])===d))}}),mix:Object.entries(last.reduce((m,r)=>{const k=types[r[1]]||'其他';m[k]=(m[k]||0)+(ok(r[2])?r[2]:0);return m},{})).filter(x=>x[1]>0).sort((a,b)=>b[1]-a[1])};}
 function runFacts(p){const end=p.through,cut=day(end,-27),old=day(end,-55),all=(p.running||[]).filter(z=>ok(z[1])&&z[1]>0&&ok(z[2])&&z[2]>0).sort((a,b)=>String(a[0]).localeCompare(String(b[0])));
- const steady=all.filter(z=>z[1]>=4&&z[1]<=8&&ok(z[3])&&z[3]/z[2]>=.95&&z[4]>=135&&z[4]<=150&&z[5]<175&&ok(z[8])&&z[8]<1.5);
+ const steady=all.filter(z=>z[1]>=4&&z[1]<=8&&ok(z[3])&&z[3]/z[2]>=.95&&ok(z[4])&&z[4]>=135&&z[4]<=150&&ok(z[5])&&z[5]<175&&ok(z[8])&&z[8]<1.5);
  const pack=a=>({n:a.length,pace:med(a.map(z=>z[2]/z[1])),hr:med(a.map(z=>z[4])),eff:med(a.map(z=>1000*z[1]*60/z[2]/z[4]))});
  const a=pack(steady.filter(z=>between(z,old,day(cut,-1)))),b=pack(steady.filter(z=>between(z,cut,end)));
  return {all,steady,a,b,cut,old,end,effChange:a.n>=3&&b.n>=3?delta(b.eff,a.eff):null,totalKm:sum(all.map(z=>z[1])),recentKm:sum(all.filter(z=>between(z,cut,end)).map(z=>z[1])),latest:all.at(-1),longest:[...all].sort((a,b)=>b[1]-a[1])[0]};
