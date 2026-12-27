@@ -53,6 +53,7 @@ async function nav(page,tab,title){
  assert.equal(await page.locator('nav [data-tab="'+tab+'"]').getAttribute('aria-current'),'page');
 }
 async function pickDay(page,date){
+ if(!await page.locator('#week-select').count())await nav(page,'week','訓練');
  await page.locator('#week-select').selectOption(C.sunday(date));
  await page.locator('.day-tile[data-date="'+date+'"]').click();
  await page.waitForFunction(d=>document.querySelector('.day-tile[aria-pressed="true"]')?.dataset.date===d,date);
@@ -103,15 +104,19 @@ async function testView(name,opts,large=false){
   for(const o of [options.at(-1),options[0]]){await page.locator('#run-select').selectOption(o.value);assert.equal(await chosen(page,'#run-select'),o.value);await checkWidth(page,name+' run selection');}
   for(const n of [4,8,16]){await page.locator('[data-runperiod="'+n+'"]').click();assert.equal(await page.locator('[data-runperiod="'+n+'"]').getAttribute('aria-pressed'),'true');assert.equal(await page.locator('#weekly-run-table tbody tr').count(),Math.min(n,C.weeklyRuns(snapshot).length));}
   await openDisclosures(page);assert.match(await read(page,'#weekly-run-table'),/km/);assert.match(await read(page,'#efficiency-method'),/m\/心跳|m\/beat/);assert.equal(await page.locator('[role="img"][aria-label]').count()>=1,true);await checkWidth(page,name+' running expanded');
-  await nav(page,'analysis','綜合表現');await visible(page,'#activity-filter');
+  await nav(page,'analysis','綜合表現');
   assert.equal(await page.locator('.station').count(),8);
   for(const n of [7,14,28]){await page.locator('[data-loadperiod="'+n+'"]').click();assert.equal(await page.locator('[data-loadperiod="'+n+'"]').getAttribute('aria-pressed'),'true');assert.equal(await page.locator('#volume-table tbody tr').count(),n);}
+  await openDisclosures(page);assert.match(await read(page,'#volume-table'),/分/);await checkWidth(page,name+' analysis expanded');
+  await nav(page,'log','訓練紀錄');await visible(page,'#activity-filter');
   assert.equal(await page.locator('#history-list .activity').count(),Math.min(12,snapshot.recent.length));
   await page.locator('[data-more-history]').click();assert.equal(await page.locator('#history-list .activity').count(),Math.min(24,snapshot.recent.length));
-  await page.locator('#activity-filter').selectOption('running');assert.equal(await page.locator('#history-list .activity').count(),Math.min(12,snapshot.recent.filter(r=>r[1]==='running').length));assert(!(await read(page,'#history-list')).includes('力量'));
+  await page.locator('#activity-filter').selectOption('running');assert.equal(await page.locator('#history-list .activity').count(),Math.min(12,snapshot.recent.filter(r=>r[1]==='running').length));assert.equal(await page.locator('#history-list .activity .log-main b').allTextContents().then(x=>x.every(v=>v==='跑步')),true);
   await page.locator('[data-more-history]').click();assert.equal(await page.locator('#history-list .activity').count(),Math.min(24,snapshot.recent.filter(r=>r[1]==='running').length));
   await page.locator('#activity-filter').selectOption('all');assert.equal(await page.locator('#history-list .activity').count(),12);
-  await openDisclosures(page);assert.match(await read(page,'#volume-table'),/分/);await checkWidth(page,name+' analysis expanded');
+  await page.locator('#history-query').fill('2026-12-27');assert.equal(await page.locator('#history-list .activity').count(),snapshot.recent.filter(r=>C.dkey(r[0])==='2026-12-27').length);await page.locator('#history-list .activity').first().click();await page.waitForURL('**/#week');assert.match(await read(page,'.actual-card'),/12:14/);
+  await nav(page,'today','今日');assert.equal(await page.locator('.pulse-day').count(),7);await checkWidth(page,name+' today');await page.locator('.today-hero [data-open-date]').click();await page.waitForURL('**/#week');assert.equal(await current(page),snapshot.through);
+  await nav(page,'log','訓練紀錄');await page.locator('#history-query').fill('');await openDisclosures(page);await checkWidth(page,name+' log expanded');
   await page.locator('#data-open').click();await visible(page,'#data-dialog[open]');assert.equal(await page.locator('#data-open').getAttribute('aria-expanded'),'true');await targets(page,'#data-dialog [data-close]');
   await page.locator('[data-theme-choice="system"]').click();assert.equal(await page.locator('html').getAttribute('data-theme'),'system');await page.locator('[data-theme-choice="dark"]').click();assert.equal(await page.locator('html').getAttribute('data-theme'),'dark');
   // No actual Garmin request: local re-read only.
@@ -163,11 +168,11 @@ async function offline(){
  try{
   await page.goto(url+'?entry=138#week');await ready(page);
   await page.waitForFunction(()=>!!navigator.serviceWorker.controller,{},{timeout:20000});
-  await nav(page,'running','跑步');await nav(page,'analysis','綜合表現');
+  await nav(page,'running','跑步');await nav(page,'analysis','綜合表現');await nav(page,'log','訓練紀錄');
   await ctx.setOffline(true);await page.reload({waitUntil:'domcontentloaded'});await ready(page);await visible(page,'#activity-filter');
   await nav(page,'week','訓練');await visible(page,'.planned-card');await nav(page,'running','跑步');await visible(page,'#run-select');
-  await nav(page,'analysis','綜合表現');await visible(page,'#activity-filter');assert.equal(await page.evaluate(()=>navigator.onLine),false);assert.match(await read(page,'#source-status'),/離線/);await checkWidth(page,'cached offline');
-  check();console.log('PASS service worker offline reload and all three tabs');
+  await nav(page,'analysis','綜合表現');await nav(page,'today','今日');await visible(page,'.today-hero');await nav(page,'log','訓練紀錄');await visible(page,'#activity-filter');assert.equal(await page.evaluate(()=>navigator.onLine),false);assert.match(await read(page,'#source-status'),/離線/);await checkWidth(page,'cached offline');
+  check();console.log('PASS service worker offline reload and all five tabs');
  }finally{await ctx.close()}
 }
 (async()=>{

@@ -3,28 +3,28 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#121711">
+  <meta name="theme-color" content="#11161d">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="description" content="HYROX LAB｜訓練、跑步與比賽準備">
   <title>HYROX LAB · Race to Taipei</title>
-  <link rel="manifest" href="./manifest.webmanifest?v=158">
+  <link rel="manifest" href="./manifest.webmanifest?v=159">
   <link rel="apple-touch-icon" href="./apple-touch-icon.png">
-  <link rel="stylesheet" href="./interface.css?v=158">
-  <script src="./coach-core.js?v=158" defer></script>
-  <script src="./lab.js?v=158" defer></script>
-  <script src="./coach-app.js?v=158.1" defer></script>
+  <link rel="stylesheet" href="./interface.css?v=159">
+  <script src="./coach-core.js?v=159" defer></script>
+  <script src="./lab.js?v=159" defer></script>
+  <script src="./coach-app.js?v=159" defer></script>
 </head>
 <body>
   <a class="skip" href="#app">跳至主要內容</a>
   <header class="topbar">
     <div class="mast">
-      <a href="#week" class="brand" aria-label="HYROX LAB 訓練首頁"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 44 44"><path d="M7 31 17 13l7 12 6-12h7L24 36l-7-13-4 8Z" fill="currentColor"/></svg></span><span><strong>HYROX<span>LAB</span></strong><small>RACE PREP / 2027</small></span></a>
+      <a href="#today" class="brand" aria-label="HYROX LAB 訓練首頁"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 44 44"><path d="M7 31 17 13l7 12 6-12h7L24 36l-7-13-4 8Z" fill="currentColor"/></svg></span><span><strong>HYROX<span>LAB</span></strong><small>RACE PREP / 2027</small></span></a>
       <div class="top-actions"><span id="source-status" class="source-status" role="status"><i></i><span>讀取中</span></span><button type="button" id="data-open" class="icon-button" aria-label="資料與設定"><svg class="icon" viewBox="0 0 24 24"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2" fill="var(--panel)"/><circle cx="15" cy="17" r="2" fill="var(--panel)"/></svg></button></div>
     </div>
   </header>
   <main id="app" tabindex="-1" class="workspace"><div class="loading"><div class="loading-bar"></div><h1>準備今日訓練…</h1><p>讀取課表與 Garmin 快照。</p></div></main>
-  <nav class="nav" aria-label="主要導覽"><a data-tab="week" href="#week"><svg class="icon" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="16" rx="3"/><path d="M8 3v5m8-5v5M4 10h16m-11 6 2 2 4-4"/></svg><span>訓練</span></a><a data-tab="running" href="#running"><svg class="icon" viewBox="0 0 24 24"><circle cx="15" cy="4.5" r="2"/><path d="m9 9 4-2 4 5 4 1M13 8l-3 6 4 3 1 4M10 14l-4 5H2"/></svg><span>跑步</span></a><a data-tab="analysis" href="#analysis"><svg class="icon" viewBox="0 0 24 24"><path d="M4 20h16M5 17v-4m5 4V9m5 8v-7m5 7V4"/></svg><span>表現</span></a></nav>
+  <nav class="nav" aria-label="主要導覽"><a data-tab="today" href="#today"><svg class="icon" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10H3zM9 20v-7h6v7"/></svg><span>今日</span></a><a data-tab="week" href="#week"><svg class="icon" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="16" rx="3"/><path d="M8 3v5m8-5v5M4 10h16m-11 6 2 2 4-4"/></svg><span>課表</span></a><a data-tab="running" href="#running"><svg class="icon" viewBox="0 0 24 24"><circle cx="15" cy="4.5" r="2"/><path d="m9 9 4-2 4 5 4 1M13 8l-3 6 4 3 1 4M10 14l-4 5H2"/></svg><span>跑步</span></a><a data-tab="analysis" href="#analysis"><svg class="icon" viewBox="0 0 24 24"><path d="M4 20h16M5 17v-4m5 4V9m5 8v-7m5 7V4"/></svg><span>表現</span></a><a data-tab="log" href="#log"><svg class="icon" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg><span>紀錄</span></a></nav>
   <dialog id="data-dialog" aria-labelledby="data-dialog-title"><div class="dialog-head"><h2 id="data-dialog-title">資料與設定</h2><button type="button" class="icon-button" data-close aria-label="關閉資料與設定"><svg class="icon" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div><div id="data-dialog-body"></div></dialog>
   <noscript><div class="noscript">此訓練工作室需要 JavaScript。請啟用後重新載入，避免顯示過時課表。</div></noscript>
 </body>
