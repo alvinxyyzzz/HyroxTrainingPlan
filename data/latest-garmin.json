@@ -1,10 +1,10 @@
 {
-  "version": "2026-12-25-release-138",
-  "dataThrough": "2026-12-25",
-  "lastSync": "2026-12-25T03:39:46+00:00",
-  "latestReview": "2026-12-25",
+  "version": "2026-12-27-release-158",
+  "dataThrough": "2026-12-27",
+  "lastSync": "2026-12-27T12:29:17+00:00",
+  "latestReview": "2026-12-27",
   "metrics": {
-    "activities": 125,
+    "activities": 131,
     "runs": 53,
     "totalKm": 248.2793
   },
@@ -64,13 +64,17 @@
     {
       "w": "12/20",
       "km": 8.4971
+    },
+    {
+      "w": "12/27",
+      "km": 0
     }
   ],
   "historicalRefresh": {
-    "fetched": 125,
-    "new": 1,
+    "fetched": 131,
+    "new": 0,
     "revised": 0,
-    "warnings": 33,
+    "warnings": 42,
     "connectCorrectedSetsComplete": false
   },
   "source": "Garmin Personal API to Google Drive, public date-level dashboard snapshot."

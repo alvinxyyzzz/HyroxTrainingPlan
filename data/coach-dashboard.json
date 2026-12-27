@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "through": "2026-12-25",
+  "through": "2026-12-27",
   "vo2": [
     [
       "2026-09-24",
@@ -414,20 +414,20 @@
     [
       "2026-12-20",
       [
-        49,
+        49.2,
+        6
+      ],
+      [
+        41.5,
         4
       ],
       [
-        42,
-        2
+        84.2,
+        4
       ],
       [
-        75,
-        2
-      ],
-      [
-        5.4,
-        2
+        6.6,
+        4
       ]
     ]
   ],
@@ -584,9 +584,15 @@
     ],
     [
       "2026-12-20",
-      494.3,
-      5,
-      5
+      632.3,
+      9,
+      9
+    ],
+    [
+      "2026-12-27",
+      98.3,
+      2,
+      2
     ]
   ],
   "recent": [
@@ -2214,6 +2220,84 @@
       0,
       0.1029,
       "A0125"
+    ],
+    [
+      "2026-12-26 #01",
+      "walking",
+      13.5,
+      0.9122,
+      null,
+      78,
+      91,
+      0,
+      0,
+      0.1984,
+      "A0126"
+    ],
+    [
+      "2026-12-26 #02",
+      "cross_country_indoor_skiing",
+      7.8,
+      1.5,
+      null,
+      144,
+      166,
+      2,
+      0,
+      28.7613,
+      "A0127"
+    ],
+    [
+      "2026-12-26 #03",
+      "strength_training",
+      34.6,
+      null,
+      null,
+      104,
+      147,
+      0.7,
+      0.5,
+      17.7626,
+      "A0128"
+    ],
+    [
+      "2026-12-26 #04",
+      "hiit",
+      20.1,
+      0,
+      null,
+      159,
+      172,
+      3,
+      0.7,
+      91.2893,
+      "A0129"
+    ],
+    [
+      "2026-12-27 #01",
+      "strength_training",
+      20.6,
+      null,
+      null,
+      107,
+      146,
+      0.5,
+      0,
+      8.3172,
+      "A0130"
+    ],
+    [
+      "2026-12-27 #02",
+      "hiit",
+      12.2,
+      0,
+      null,
+      164,
+      179,
+      2.5,
+      2.1,
+      89.9652,
+      "A0131"
     ]
   ],
   "running": [
@@ -6839,6 +6923,15 @@
       184,
       141,
       "Garmin"
+    ],
+    [
+      "2026-12-26",
+      "SkiErg",
+      1500,
+      470.583,
+      156.9,
+      144,
+      "Garmin"
     ]
   ],
   "intervals": [
@@ -8278,6 +8371,30 @@
       "2026-12-24",
       50,
       38,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "2026-12-25",
+      50,
+      42,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      "2026-12-26",
+      49,
+      40,
       null,
       null,
       null,
@@ -10086,6 +10203,202 @@
       null,
       null,
       "GARMIN_FIRST_CANDIDATE_PROVISIONAL"
+    ],
+    [
+      "A0128",
+      null,
+      null,
+      null,
+      "GARMIN_FIRST_CANDIDATE_PROVISIONAL"
+    ],
+    [
+      "A0128",
+      null,
+      null,
+      null,
+      "GARMIN_FIRST_CANDIDATE_PROVISIONAL"
+    ],
+    [
+      "A0128",
+      null,
+      null,
+      null,
+      "GARMIN_FIRST_CANDIDATE_PROVISIONAL"
+    ],
+    [
+      "A0128",
+      null,
+      null,
+      null,
+      "GARMIN_FIRST_CANDIDATE_PROVISIONAL"
+    ],
+    [
+      "A0128",
+      null,
+      null,
+      null,
+      "GARMIN_FIRST_CANDIDATE_PROVISIONAL"
+    ],
+    [
+      "A0128",
+      null,
+      null,
+      null,
+      "GARMIN_FIRST_CANDIDATE_PROVISIONAL"
+    ],
+    [
+      "A0128",
+      null,
+      null,
+      null,
+      "GARMIN_FIRST_CANDIDATE_PROVISIONAL"
+    ],
+    [
+      "A0128",
+      null,
+      null,
+      null,
+      "GARMIN_FIRST_CANDIDATE_PROVISIONAL"
+    ],
+    [
+      "A0128",
+      null,
+      null,
+      null,
+      "GARMIN_FIRST_CANDIDATE_PROVISIONAL"
+    ],
+    [
+      "A0128",
+      null,
+      null,
+      null,
+      "GARMIN_FIRST_CANDIDATE_PROVISIONAL"
+    ],
+    [
+      "A0128",
+      null,
+      null,
+      null,
+      "GARMIN_FIRST_CANDIDATE_PROVISIONAL"
+    ],
+    [
+      "A0128",
+      null,
+      null,
+      null,
+      "GARMIN_FIRST_CANDIDATE_PROVISIONAL"
+    ],
+    [
+      "A0128",
+      null,
+      null,
+      null,
+      "GARMIN_FIRST_CANDIDATE_PROVISIONAL"
+    ],
+    [
+      "A0128",
+      null,
+      null,
+      null,
+      "GARMIN_FIRST_CANDIDATE_PROVISIONAL"
+    ],
+    [
+      "A0128",
+      null,
+      null,
+      null,
+      "GARMIN_FIRST_CANDIDATE_PROVISIONAL"
+    ],
+    [
+      "A0128",
+      null,
+      null,
+      null,
+      "GARMIN_FIRST_CANDIDATE_PROVISIONAL"
+    ],
+    [
+      "A0128",
+      null,
+      null,
+      null,
+      "GARMIN_FIRST_CANDIDATE_PROVISIONAL"
+    ],
+    [
+      "A0128",
+      null,
+      null,
+      null,
+      "GARMIN_FIRST_CANDIDATE_PROVISIONAL"
+    ],
+    [
+      "A0130",
+      null,
+      null,
+      null,
+      "UNCLASSIFIED"
+    ],
+    [
+      "A0130",
+      null,
+      null,
+      null,
+      "UNCLASSIFIED"
+    ],
+    [
+      "A0130",
+      null,
+      null,
+      null,
+      "UNCLASSIFIED"
+    ],
+    [
+      "A0130",
+      null,
+      null,
+      null,
+      "UNCLASSIFIED"
+    ],
+    [
+      "A0130",
+      null,
+      null,
+      null,
+      "UNCLASSIFIED"
+    ],
+    [
+      "A0130",
+      null,
+      null,
+      null,
+      "UNCLASSIFIED"
+    ],
+    [
+      "A0130",
+      null,
+      null,
+      null,
+      "GARMIN_FIRST_CANDIDATE_PROVISIONAL"
+    ],
+    [
+      "A0130",
+      null,
+      null,
+      null,
+      "GARMIN_FIRST_CANDIDATE_PROVISIONAL"
+    ],
+    [
+      "A0130",
+      null,
+      null,
+      null,
+      "GARMIN_FIRST_CANDIDATE_PROVISIONAL"
+    ],
+    [
+      "A0130",
+      null,
+      null,
+      null,
+      "GARMIN_FIRST_CANDIDATE_PROVISIONAL"
     ]
   ],
   "hrBins": [
@@ -11420,6 +11733,66 @@
         23,
         11
       ]
+    ],
+    [
+      "A0128",
+      35,
+      [
+        12,
+        19,
+        4,
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      "A0127",
+      9,
+      [
+        1,
+        0,
+        2,
+        2,
+        4,
+        0
+      ]
+    ],
+    [
+      "A0129",
+      21,
+      [
+        0,
+        0,
+        1,
+        4,
+        16,
+        0
+      ]
+    ],
+    [
+      "A0131",
+      13,
+      [
+        0,
+        0,
+        1,
+        0,
+        12,
+        0
+      ]
+    ],
+    [
+      "A0130",
+      21,
+      [
+        4,
+        14,
+        3,
+        0,
+        0,
+        0
+      ]
     ]
   ],
   "zoneConfig": [
@@ -11955,6 +12328,86 @@
         ]
       ],
       "comment": "短間歇完成四趟，第三趟最快；三趟長間歇逐步放慢，平均心率約 170／171／170，前一天高強度 WOD 可能影響腿部輸出。兩天活動負荷 408.5，接下來優先恢復。以 GPS 距離計算段落配速，保留課表的名義距離；短間歇實際休 63／62／67 秒，長間歇實際休 2:48／2:30。"
+    },
+    "2026-12-26": {
+      "title": "Gym 拉／背＋Row & Sled AMRAP20",
+      "items": [
+        [
+          "SkiErg",
+          "1,500m · 7:51 · 2:37/500m"
+        ],
+        [
+          "力量",
+          "34:36 · 18 組／141 次（原始 FIT）"
+        ],
+        [
+          "FIT 划船類第 1–6 組",
+          "40kg × 10、10；50kg × 7、6、6、9"
+        ],
+        [
+          "FIT 划船類第 7–12 組",
+          "32kg × 9；39kg × 8、8；45kg × 6、6；39kg × 8"
+        ],
+        [
+          "FIT 拉類第 13–18 組",
+          "40kg × 10；60kg × 7、6；50kg × 10、10、5（手錶候選 pull_up）"
+        ],
+        [
+          "AMRAP 20:00",
+          "Row 250m → Sled Pull 12.5m → Sled Push 12.5m"
+        ],
+        [
+          "雪橇重量",
+          "你回報 103kg；Garmin 備註 Push / Pull 各 105kg，待確認"
+        ],
+        [
+          "估計成績",
+          "6R＋Row＋Pull（第 7 輪剩 Push）"
+        ],
+        [
+          "估計完成量",
+          "Row 1,750m · Pull 87.5m · Push 75m"
+        ],
+        [
+          "Garmin HIIT",
+          "20:08（運動計時 20:00） · 心率 159／172 · TE 3.0／0.7 · 負荷 91.3"
+        ]
+      ],
+      "comment": "滑雪、拉類力量、雪橇與划船的複合訓練。重訓動作名稱為原始 FIT 候選，不能視為 Garmin Connect 最終更正。雪橇重量來源有差異，輪數為回憶估計；保留原始備註及口述。"
+    },
+    "2026-12-27": {
+      "title": "Gym 腿訓＋Wall Ball / Lunge AMRAP",
+      "items": [
+        [
+          "腿部重訓",
+          "20:34 · 10 組／83 次（FIT）"
+        ],
+        [
+          "第 1–6 組（動作未分類）",
+          "40kg × 10；50kg × 10；60kg × 10、10；70kg × 9、7；依回報推定坐姿腿推"
+        ],
+        [
+          "第 7–10 組（FIT squat 候選）",
+          "40kg × 9；50kg × 8；60kg × 6、4"
+        ],
+        [
+          "AMRAP",
+          "6kg Wall Ball 15 顆 → 25kg Lunge 12.5m；Garmin 備註確認"
+        ],
+        [
+          "原定／實際",
+          "20:00／12:14；太累提前停止"
+        ],
+        [
+          "估計輪數與完成量",
+          "6–7R · 約 90–105 顆牆球、75–87.5m 弓步"
+        ],
+        [
+          "Garmin HIIT",
+          "心率 164／179 · TE 2.5／2.1 · 負荷 90.0"
+        ]
+      ],
+      "comment": "前日雪橇加拉類力量，今日腿訓後再做牆球與負重弓步；局部肌肉疲勞是可能的因素。今日 HIIT 僅 12:14、負荷仍接近昨天 20 分鐘。實際輪數待確認；不補做漏掉的時間。先恢復，恢復後以輕鬆跑重新接回跑步節奏。"
     }
   },
   "latestLong": {
