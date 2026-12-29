@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "asOfDate": "2026-12-27",
+  "asOfDate": "2026-12-28",
   "timezone": "Asia/Taipei",
   "freshness": {
     "source": "Garmin Personal API → Google Drive authorized ingestion; readback checked",
-    "activityThrough": "2026-12-27",
-    "recoveryThrough": "2026-12-26",
-    "latestSuccessfulLogUTC": "2026-12-27T12:29:17+00:00",
+    "activityThrough": "2026-12-28",
+    "recoveryThrough": "2026-12-29",
+    "latestSuccessfulLogUTC": "2026-12-29T02:29:27+00:00",
     "latestSuccessfulLogWindow": [
-      "2025-12-27",
-      "2026-12-28"
+      "2026-12-26",
+      "2026-12-30"
     ],
-    "latestFetched": 131,
+    "latestFetched": 7,
     "newActivities": 0,
     "newLaps": 0,
     "revisedActivities": 0,
-    "latestLogStatus": "ok_with_warnings",
+    "latestLogStatus": "ok",
     "historicalRefreshUTC": "2026-12-27T12:29:17+00:00",
     "historicalRefreshStatus": "ok_with_warnings",
     "historicalWarningCount": 42,
@@ -29,58 +29,67 @@
   },
   "activitySummary": {
     "since": "2026-09-24",
-    "activityFiles": 131,
-    "runningFiles": 53,
-    "dedicatedRunningKm": 248.2793
+    "activityFiles": 132,
+    "runningFiles": 54,
+    "dedicatedRunningKm": 259.8049
   },
   "windows": [
     {
-      "start": "2026-12-14",
-      "end": "2026-12-20",
-      "files": 6,
-      "activeDates": 3,
-      "elapsedMin": 135.56,
+      "start": "2026-12-15",
+      "end": "2026-12-21",
+      "files": 8,
+      "activeDates": 4,
+      "elapsedMin": 191.2,
+      "structuredWorkoutElapsedMin": 191.2,
+      "walkingCount": 0,
+      "walkKm": 0,
       "runCount": 2,
       "runKm": 9.5867
     },
     {
-      "start": "2026-12-21",
-      "end": "2026-12-27",
-      "files": 11,
+      "start": "2026-12-22",
+      "end": "2026-12-28",
+      "files": 10,
       "activeDates": 6,
-      "elapsedMin": 271.3,
-      "structuredWorkoutElapsedMin": 230.38,
+      "elapsedMin": 279,
+      "structuredWorkoutElapsedMin": 238.1,
       "walkingCount": 2,
       "walkKm": 2.5992,
-      "runCount": 1,
-      "runKm": 8.4971
+      "runCount": 2,
+      "runKm": 20.0227
     },
     {
-      "start": "2026-12-14",
-      "end": "2026-12-27",
-      "files": 17,
-      "activeDates": 9,
-      "elapsedMin": 406.85,
-      "runCount": 3,
-      "runKm": 18.0838
+      "start": "2026-12-15",
+      "end": "2026-12-28",
+      "files": 18,
+      "activeDates": 10,
+      "elapsedMin": 470.2,
+      "structuredWorkoutElapsedMin": 429.3,
+      "walkingCount": 2,
+      "walkKm": 2.5992,
+      "runCount": 4,
+      "runKm": 29.6094
     },
     {
-      "start": "2026-11-30",
-      "end": "2026-12-27",
+      "start": "2026-12-01",
+      "end": "2026-12-28",
       "files": 42,
       "activeDates": 21,
-      "elapsedMin": 999.38,
-      "runCount": 11,
-      "runKm": 70.0461
+      "elapsedMin": 1026.5,
+      "structuredWorkoutElapsedMin": 985.6,
+      "walkingCount": 2,
+      "walkKm": 2.5992,
+      "runCount": 12,
+      "runKm": 81.5717
     }
   ],
   "recoveryCoverage": {
     "last7days": 7,
-    "datesWithRecords": 6,
-    "sleepValid": 4,
-    "overnightHrvValid": 4,
+    "datesWithRecords": 7,
+    "sleepValid": 6,
+    "overnightHrvValid": 6,
     "action": "Avoid treating missing readings as zero, avoid using coverage as diagnosis.",
-    "latestRecoveryThrough": "2026-12-26"
+    "latestRecoveryThrough": "2026-12-29"
   },
   "wod": {
     "date": "2026-12-23",
@@ -146,9 +155,9 @@
     "caveat": "Nominal workout distances are reported prescription/completion, not GPS recorded distances. Slowing on this session alone is not evidence of fitness decline."
   },
   "notes": [
-    "Activity and optional HIIT notes synced through 2026-12-27; wellness source through 2026-12-26.",
-    "Current day may be partial; date windows include only synced activities.",
-    "Elapsed includes rest and non-moving time. Activity files are not full training sessions.",
+    "Activity source through 2026-12-28; wellness source through 2026-12-29; Petra last verified photo class 2026-12-23.",
+    "Current day may be partial; rolling windows end on the activity data date.",
+    "Activity durations in rolling windows are aggregated from date-level summaries rounded to 0.1 min; elapsed includes rest and non-moving time. Activity files are not full training sessions.",
     "No raw activity IDs, private photo URLs or raw tracks in this public summary."
   ]
 }
